@@ -1,4 +1,5 @@
-To install the development version of IOS for the first time, download all of the following files:
+# First time installation
+If this is your first time installing the development version of IOS, download all of the following files:
 
 - http://dl.dropbox.com/u/14644518/ios_dev.zip
 - http://dl.dropbox.com/u/14644518/client.dll
@@ -9,4 +10,6 @@ To make sure you extracted into the right folder, check if the path to your maps
 
 2. Copy client.dll and server.dll to your ios_dev\bin\ folder. Replace existing files if necessary.
 
-To keep your installation up-to-date, regularly check the topic in the IRC channel #ios.dev on Quakenet for the time files were last updated. Only download the files which are newer than yours and put them in their respective folder. Overwrite old files. You have to close IOS before replacing the files. Restarting Steam is not required.
+## Keeping it up-to-date
+
+To keep up with changes, regularly check the topic in the IRC channel #ios.dev on Quakenet for the time files were last updated. Only download the files which are newer than yours and put them in their respective folder. Overwrite old files. You have to close IOS before replacing the files. Restarting Steam is not required.
