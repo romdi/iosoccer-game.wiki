@@ -1,3 +1,3 @@
-## Joining
+## Joining a match
 ## Shooting
 ## Goalkeeping
