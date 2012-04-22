@@ -6,6 +6,8 @@ If this is your first time installing the development version of IOS, download a
 - http://dl.dropbox.com/u/14644518/client.dll
 - http://dl.dropbox.com/u/14644518/server.dll
 
+After downloading, follow these steps:
+
 1. Extract ios_dev.zip into your sourcemods folder. E.g. "D:\Games\Steam\steamapps\sourcemods\".
 To make sure you extracted into the right folder, check if the path to your maps folder looks similar to this: "D:\Games\Steam\steamapps\sourcemods\ios_dev\maps".
 
