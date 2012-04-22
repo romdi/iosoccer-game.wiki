@@ -1,4 +1,4 @@
-# First time installation
+## First time installation
 If this is your first time installing the development version of IOS, download all of the following files:
 
 - http://dl.dropbox.com/u/14644518/ios_dev.zip
