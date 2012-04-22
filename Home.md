@@ -1,1 +1,1 @@
-[[Installing IOS DEV]]
+[[How to install IOS Dev]]
