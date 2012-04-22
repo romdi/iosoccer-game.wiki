@@ -1,4 +1,4 @@
-# Installing IOS DEV
+# How to install IOS Dev
 ## First time installation
 If this is your first time installing the development version of IOS, download all of the following files:
 
