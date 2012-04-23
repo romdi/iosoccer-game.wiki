@@ -51,3 +51,13 @@ By holding a shot button at the same time, the keeper will try to catch an appro
 If the ball comes directly to you at chest height, just hold a shot button to catch or deflect it.
 
 To pick up balls from the ground, hold a shot button while looking down. A high ball speed might prevent you from picking it up.
+
+## Gameplay during intermissions
+
+During warm up, half-times, cool down and other breaks, you can create your own ball for practicing.
+
+Type `bind G createplayerball` into the console, then press `G` every time you want your ball to appear in front of you. 
+
+When the intermission is over, all player balls are removed.
+
+Note that keepers can only deflect, not catch balls during intermissions.
