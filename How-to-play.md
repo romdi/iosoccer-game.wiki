@@ -28,6 +28,10 @@ To perform a power shot press `RMB`.
 
 Pressing `MMB` will perform a power shot with a fixed strength, which is independent from the position of the white strength line. The amount of stamina used by this shot can be set with the console variable `cl_fixed_powershot_strength` using values between `0` and `100`. This shot is similar to the powershot in previous IOS versions, but should only be used in emergency situations where setting the strength manually might not be quick enough, e.g. to clear the ball with maximum strength.
 
+## Ball Curving
+
+You can curve the ball when shooting by holding one or two additional keys. Holding `A` curves the ball to the left, `D` to the right. Use `Q` for backspin and `E` for topspin. You can combine two curves.
+
 ## Headers
 
 When the ball is near your player's head and you hold one of the shot buttons, the player will perform a header. Power headers with `RMB` are stronger than regular ones. Your player's move direction and speed is the biggest factor in controlling where the ball will go.
