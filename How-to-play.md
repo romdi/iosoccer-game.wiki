@@ -21,4 +21,17 @@ You can adjust the strength of the power shot by moving the white strength line 
 To perform a power shot press the `right mouse button`.
 
 Pressing the `middle mouse button` will perform a power shot with a fixed strength, which is independent from the position of the white strength line. The amount of stamina used by this shot can be set with the console variable `cl_fixed_powershot_strength` using values between `0` and `100`. This shot is similar to the powershot in previous IOS versions, but should only be used in emergency situations where setting the strength manually might not be quick enough, e.g. to clear the ball with maximum strength.
+
+## Headers
+
+When the ball is near your player's head and you hold one of the shot buttons, the player will perform a header. Power headers with `right mouse button` are stronger than regular ones. Your player's move direction and speed is the biggest factor in controlling where the ball will go.
+
+## Special Moves
+
+To do a volley shot, press `SPACE` and `right mouse button` when the ball is at hip height.
+
+Diving headers can be performed in the opponent's penalty box by holding `right mouse button` when the ball is at head height.
+
+Slide tackles can be performed by holding `CTRL` and one of the shot buttons. A higher player speed results in a stronger shot when hitting the ball while sliding. If you hit a player instead of the ball, a foul will be giving, resulting in a yellow card for you.
+
 ## Goalkeeping
