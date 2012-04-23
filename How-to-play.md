@@ -38,7 +38,7 @@ To do a volley shot, press `SPACE` and `RMB` when the ball is at hip height.
 
 Diving headers can be performed in the opponent's penalty box by holding `RMB` when the ball is at head height.
 
-Slide tackles can be performed by holding `CTRL` and one of the shot buttons. A higher player speed results in a stronger shot when hitting the ball while sliding. If you hit a player instead of the ball, a foul will be giving, resulting in a yellow card for you.
+Slide tackles can be performed by holding `CTRL` and one of the shot buttons. A higher player speed results in a stronger shot when hitting the ball while sliding. If you hit a player instead of the ball, a foul will be given, resulting in a yellow card for you.
 
 ## Goalkeeping
 
