@@ -18,25 +18,25 @@ Your stamina bar can be seen on the bottom right of the screen. Sprinting, jumpi
 Stamina will automatically recover when running, walking or standing still. Standing still recovers most stamina per second, followed by walking and running.
 
 ## Dribbling
-Hold the `left mouse button` to dribble with the ball. Move the mouse to change the direction the ball is traveling.
+Hold `LMB` to dribble with the ball. Move the mouse to change the direction the ball is traveling.
 
 ## Shooting
 The power shot of previous IOS versions was replaced by a more flexible system.
 
 You can adjust the strength of the power shot by moving the white strength line in the stamina bar up or down using either your `mouse wheel` or the number keys `1` to `5`. The strength line indicates the maximum amount of stamina which will be used for a power shot. The more stamina you sacrifice, the stronger the shot will be. If your strength line is higher than the amount of stamina you have left, the power shot will use up all of the remaining stamina and its strength will be proportional to the consumed amount.
-To perform a power shot press the `right mouse button`.
+To perform a power shot press `RMB`.
 
-Pressing the `middle mouse button` will perform a power shot with a fixed strength, which is independent from the position of the white strength line. The amount of stamina used by this shot can be set with the console variable `cl_fixed_powershot_strength` using values between `0` and `100`. This shot is similar to the powershot in previous IOS versions, but should only be used in emergency situations where setting the strength manually might not be quick enough, e.g. to clear the ball with maximum strength.
+Pressing `MMB` will perform a power shot with a fixed strength, which is independent from the position of the white strength line. The amount of stamina used by this shot can be set with the console variable `cl_fixed_powershot_strength` using values between `0` and `100`. This shot is similar to the powershot in previous IOS versions, but should only be used in emergency situations where setting the strength manually might not be quick enough, e.g. to clear the ball with maximum strength.
 
 ## Headers
 
-When the ball is near your player's head and you hold one of the shot buttons, the player will perform a header. Power headers with `right mouse button` are stronger than regular ones. Your player's move direction and speed is the biggest factor in controlling where the ball will go.
+When the ball is near your player's head and you hold one of the shot buttons, the player will perform a header. Power headers with `RMB` are stronger than regular ones. Your player's move direction and speed is the biggest factor in controlling where the ball will go.
 
 ## Special Moves
 
 To do a volley shot, press `SPACE` and `right mouse button` when the ball is at hip height.
 
-Diving headers can be performed in the opponent's penalty box by holding `right mouse button` when the ball is at head height.
+Diving headers can be performed in the opponent's penalty box by holding `RMB` when the ball is at head height.
 
 Slide tackles can be performed by holding `CTRL` and one of the shot buttons. A higher player speed results in a stronger shot when hitting the ball while sliding. If you hit a player instead of the ball, a foul will be giving, resulting in a yellow card for you.
 
