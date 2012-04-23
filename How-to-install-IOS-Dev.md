@@ -10,10 +10,12 @@ Select `Tools` and look for `Source SDK Base 2007` in the list. Right-click and 
 - http://dl.dropbox.com/u/14644518/client.dll
 - http://dl.dropbox.com/u/14644518/server.dll
 
-3. Extract `ios_dev.zip` into your sourcemods folder (e.g. `C:\Program Files\Steam\steamapps\sourcemods\`).  
-To make sure you extracted it into the right folder, check if the path to your maps folder looks similar to this:   `C:\Program Files\Steam\steamapps\sourcemods\ios_dev\maps`.
+3. Extract `ios_dev.zip` into your `sourcemods` folder (e.g. `C:\Program Files\Steam\steamapps\sourcemods\`).  
+To make sure you extracted it into the right folder, check if the path to your `maps` folder looks similar to this:   `C:\Program Files\Steam\steamapps\sourcemods\ios_dev\maps`.
 
 4. Copy `client.dll` and `server.dll` to your `ios_dev\bin\` folder. Replace existing files if necessary.
+
+5. Restart Steam to have the mod show up in your game list.
 
 ## Keeping it up-to-date
 
