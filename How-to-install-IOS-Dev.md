@@ -15,7 +15,7 @@ To make sure you extracted it into the right folder, check if the path to your `
 
 4. Copy `client.dll` and `server.dll` to your `ios_dev\bin\` folder. Replace existing files if necessary.
 
-5. Restart Steam to have the mod show up in your game list.
+5. Restart Steam. The mod should now show up in your game list.
 
 ## Keeping it up-to-date
 
