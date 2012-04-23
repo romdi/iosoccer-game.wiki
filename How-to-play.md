@@ -1,7 +1,7 @@
-`LMB = Left Mouse Button`
+## Glossary
 
-`RMB = Right Mouse Button`
-
+`LMB = Left Mouse Button`,
+`RMB = Right Mouse Button`,
 `MMB = Middle Mouse Button`
 
 ## Joining a match
