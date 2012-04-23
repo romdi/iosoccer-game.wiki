@@ -34,10 +34,13 @@ When the ball is near your player's head and you hold one of the shot buttons, t
 
 ## Special Moves
 
-To do a volley shot, press `SPACE` and `right mouse button` when the ball is at hip height.
+To do a volley shot, press `SPACE` and `RMB` when the ball is at hip height.
 
 Diving headers can be performed in the opponent's penalty box by holding `RMB` when the ball is at head height.
 
 Slide tackles can be performed by holding `CTRL` and one of the shot buttons. A higher player speed results in a stronger shot when hitting the ball while sliding. If you hit a player instead of the ball, a foul will be giving, resulting in a yellow card for you.
 
 ## Goalkeeping
+
+Outside his penalty box, a goal keeper has the same moves as a field player.
+Inside the box, he can dive left, right, forward and backward by holding the respective movement key from `WASD` and pressing `SPACE`. By holding a shot button at the same time, the keeper will try to catch an approaching ball. The ball can only be caught if it's under a certain speed threshold. Balls which are too fast, but can be reached by the keeper, will be deflected in the direction the keeper is looking, at a slightly reduced speed. When diving backwards on a lob ball, the keeper will try to punch it over the cross bar instead, should the ball speed be too high.
