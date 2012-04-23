@@ -2,4 +2,4 @@
 
 [[How to play]]
 
-[[Problems & Solutions]]
+[[Troubleshooting]]
