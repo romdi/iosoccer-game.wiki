@@ -21,11 +21,13 @@ Stamina will automatically recover when running, walking or standing still. Stan
 Hold `LMB` to dribble with the ball. Move the mouse to change the direction the ball is traveling.
 
 ## Shooting
-_Coming soon_
+Use `LMB` for short passes, since it doesn't use up stamina. `RMB` is the fixed powershot. Shots are performed with a fixed strength, similar to IOS B1. For a variable strength powershot, use the mouse wheel to set the strength. You can see the powershot bar moving on the bottom right on the stamina bar. Use `MMB` to perform a variable powershot.
 
 ## Ball Curving
 
 You can curve the ball when shooting by holding one or two additional keys. Holding `A` curves the ball to the left, `D` to the right. Use `Q` for backspin and `E` for topspin. You can combine two curves.
+
+If you prefer a toggle instead of holding down the buttons, type `bind Q toggle_backspin` and `bind E toggle_topspin` into the console. To get the old way back use `bind Q +backspin` and `bind E +topspin`.
 
 ## Headers
 
