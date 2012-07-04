@@ -4,7 +4,10 @@
 Go to your `Steam Library` and click the drop down menu next to the search box under the word `LIBRARY`.  
 Select `Tools` and look for `Source SDK Base 2007` in the list. Right-click and select `Install Game...`.
 
-2. Download the following three files:
+2. Run `Source SDK Base 2007` once.  
+Let it load until you see the main menu, then click `Quit`. Some people need to do this to be able to run `ios_dev`, so just run it to be sure.
+
+3. Download the following three files:
 
 - http://dl.dropbox.com/u/14644518/ios_dev.zip
 - http://dl.dropbox.com/u/14644518/client.dll
