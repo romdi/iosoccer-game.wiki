@@ -21,12 +21,7 @@ Stamina will automatically recover when running, walking or standing still. Stan
 Hold `LMB` to dribble with the ball. Move the mouse to change the direction the ball is traveling.
 
 ## Shooting
-The power shot of previous IOS versions was replaced by a more flexible system.
-
-You can adjust the strength of the power shot by moving the white strength line in the stamina bar up or down using either your `mouse wheel` or the number keys `1` to `5`. The strength line indicates the maximum amount of stamina which will be used for a power shot. The more stamina you sacrifice, the stronger the shot will be. If your strength line is higher than the amount of stamina you have left, the power shot will use up all of the remaining stamina and its strength will be proportional to the consumed amount.
-To perform a power shot press `RMB`.
-
-Pressing `MMB` will perform a power shot with a fixed strength, which is independent from the position of the white strength line. The amount of stamina used by this shot can be set with the console variable `cl_fixed_powershot_strength` using values between `0` and `100`. This shot is similar to the powershot in previous IOS versions, but should only be used in emergency situations where setting the strength manually might not be quick enough, e.g. to clear the ball with maximum strength.
+_Coming soon_
 
 ## Ball Curving
 
