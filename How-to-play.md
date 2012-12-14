@@ -21,7 +21,7 @@ Stamina will automatically recover when running, walking or standing still. Stan
 Hold `LMB` to dribble with the ball. Move the mouse to change the direction the ball is traveling.
 
 ## Shooting
-Use `LMB` for short passes. `MMB` is the fixed powershot. Shots are performed with a fixed strength. `RMB` is the charged powershot. Hhold `RMB` to charge up your shot. When you release it, it will perform a shot. Your model has to be close to the ball. Else it will not perform a shot.
+Use `LMB` for short passes. `MMB` is the fixed powershot. Shots are performed with a fixed strength. `RMB` is the charged powershot. Hold the button to charge up your shot. When you release it, it will perform a shot. Your model has to be close to the ball. Else it will not perform a shot.
  
 
 ## Ball Curving
