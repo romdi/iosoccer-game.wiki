@@ -15,7 +15,7 @@ Let it load until you see the main menu, then click `Quit`. Some people need to 
 3. Extract `ios_dev.zip` into your `sourcemods` folder (e.g. `C:\Program Files\Steam\steamapps\sourcemods\`).  
 To make sure you extracted it into the right folder, check if the path to your `maps` folder looks similar to this:   `C:\Program Files\Steam\steamapps\sourcemods\ios_dev\maps`.
 
-4. Unpack `ios_dev_update.zip` into your `sourcemods` folder too. Replace existing files.
+4. Unpack `ios_dev_update.zip` into your `sourcemods` folder too. Replace existing files. (If it asks for overwriting, click on `Yes to all`!)
 
 5. Restart Steam. The mod should now show up in your game list.
 
