@@ -15,11 +15,10 @@ Walk by holding `C` while running.
 You can sprint by holding `SHIFT` while running forward.
 Press `SPACE` to jump and `CTRL` to slide tackle.
 Your stamina bar can be seen on the bottom right of the screen. Sprinting and heading (while moving) use up stamina.
-Stamina will automatically recover when running, walking or standing still. Standing still recovers most stamina per second, followed by walking and running.
+Stamina will automatically recover when running, walking or standing still.
 
 ## Dribbling
 Hold and tap `LMB` to dribble with the ball. Move the mouse to change the direction the ball is traveling.
-
 
 ## Shooting
 Use `LMB` for short passes. `RMB` is the charged powershot. Hold the button to charge up your shot. When you release it, it will perform a shot. Your model has to be close to the ball. Else it will not perform a shot. `MMB` is the fixed powershot. Shots are performed with a fixed strength.
