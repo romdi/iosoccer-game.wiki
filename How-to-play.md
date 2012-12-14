@@ -12,9 +12,9 @@ You can take a bot keeper's position by clicking on his name in the team menu.
 ## Moving
 Run with the `WASD` keys.
 Walk by holding `C` while running.
-You can sprint by holding `SHIFT` while running forward. Sprinting sideways or backwards is not possible.
+You can sprint by holding `SHIFT` while running forward.
 Press `SPACE` to jump and `CTRL` to slide tackle.
-Your stamina bar can be seen on the bottom right of the screen. Sprinting, jumping, sliding and shooting use up stamina.
+Your stamina bar can be seen on the bottom right of the screen. Sprinting and heading (while moving) use up stamina.
 Stamina will automatically recover when running, walking or standing still. Standing still recovers most stamina per second, followed by walking and running.
 
 ## Dribbling
@@ -22,8 +22,7 @@ Hold and tap `LMB` to dribble with the ball. Move the mouse to change the direct
 
 
 ## Shooting
-Use `LMB` for short passes. `MMB` is the fixed powershot. Shots are performed with a fixed strength. `RMB` is the charged powershot. Hold the button to charge up your shot. When you release it, it will perform a shot. Your model has to be close to the ball. Else it will not perform a shot.
- 
+Use `LMB` for short passes. `RMB` is the charged powershot. Hold the button to charge up your shot. When you release it, it will perform a shot. Your model has to be close to the ball. Else it will not perform a shot. `MMB` is the fixed powershot. Shots are performed with a fixed strength.
 
 ## Ball Curving
 
@@ -37,7 +36,7 @@ When the ball is near your player's head and you hold one of the shot buttons, t
 
 To do a volley shot, press `SPACE` and `RMB` when the ball is at hip height.
 
-Diving headers can be performed in the opponent's penalty box by holding `RMB` when the ball is at head height.
+Diving headers can be performed in the opponent's penalty box by holding `RMB` without jumping when the ball is at head height.
 
 Slide tackles can be performed by holding `CTRL` and one of the shot buttons. A higher player speed results in a stronger shot when hitting the ball while sliding. If you hit a player instead of the ball, a foul will be given, resulting in a yellow card for you.
 
@@ -45,7 +44,7 @@ Slide tackles can be performed by holding `CTRL` and one of the shot buttons. A 
 
 Outside his penalty box, a goal keeper has the same moves as a field player.
 
-Inside the box, keepers can dive left, right, forward and backward by holding the respective movement key and pressing `SPACE`.
+Inside the box, keepers can dive left, right, forward by holding the `W` key and pressing `SPACE`.
 
 By holding a shot button at the same time, the keeper will try to catch an approaching ball. The ball can only be caught if it's under a certain speed threshold. Balls which are too fast, but can still be reached by the keeper, will be deflected in the direction the keeper is looking, at a slightly reduced speed. When diving backwards on a lob ball, the keeper will try to punch it over the cross bar instead.
 
@@ -59,6 +58,6 @@ During warm up, half-times, cool down and other breaks, you can create your own 
 
 Type `bind G createplayerball` into the console, then press `G` every time you want your ball to appear in front of you. 
 
-When the intermission is over, all player balls are removed.
+Type `bind F shootplayerball` into the console, shoot with your own ball and right after press `F` anytime you want to replay your shot. You can use this for training.
 
-Note that keepers can only deflect, not catch balls during intermissions.
+When the intermission is over, all player balls are removed.
