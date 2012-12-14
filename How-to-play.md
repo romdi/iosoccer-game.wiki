@@ -54,7 +54,7 @@ To pick up balls from the ground, hold a shot button while looking down. A high 
 
 ## Move camera without your model moving.
 
-Type bind `bind E +reload` into the console. While you dribble you can press 'E' when you want to look at other directions to find your teammates.
+Type bind `bind E +reload` into the console. While you dribble you can press `E` when you want to look at other directions to find your teammates.
 
 ## Gameplay during intermissions
 
