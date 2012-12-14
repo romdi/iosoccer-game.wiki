@@ -23,13 +23,13 @@ Hold and tap `LMB` to dribble with the ball. Move the mouse to change the direct
 ## Shooting
 Use `LMB` for short passes. `RMB` is the charged powershot. Hold the button to charge up your shot. When you release it, it will perform a shot. Your model has to be close to the ball. Else it will not perform a shot. `MMB` is the fixed powershot. Shots are performed with a fixed strength.
 
-## Ball Curving
-
-You can curve the ball when shooting or heading by holding one or two additional keys. Holding `A` curves the ball to the right, `D` to the left.
-
 ## Headers
 
 When the ball is near your player's head and you hold one of the shot buttons, the player will perform a header. Power headers with `RMB` are stronger than regular ones. Your player's move direction and speed is the biggest factor in controlling where the ball will go.
+
+## Ball Curving
+
+You can curve the ball when shooting or heading by holding one or two additional keys. Holding `A` curves the ball to the right, `D` to the left.
 
 ## Special Moves
 
