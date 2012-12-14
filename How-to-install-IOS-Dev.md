@@ -23,4 +23,4 @@ To make sure you extracted it into the right folder, check if the path to your `
 
 To keep up with changes, regularly check the topic in the `IRC channel #ios.dev on Quakenet` for the last time files were updated.  
 Only download files which are newer than yours and put them in their respective folder.  
-Overwrite old files. You have to close IOS before replacing the files. Restarting Steam is not required.
+Overwrite old files. (do not forget to click on `Yes to all`) You have to close IOS before replacing the files. Restarting Steam is not required.
