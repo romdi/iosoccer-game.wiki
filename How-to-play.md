@@ -18,7 +18,8 @@ Your stamina bar can be seen on the bottom right of the screen. Sprinting, jumpi
 Stamina will automatically recover when running, walking or standing still. Standing still recovers most stamina per second, followed by walking and running.
 
 ## Dribbling
-Hold `LMB` to dribble with the ball. Move the mouse to change the direction the ball is traveling.
+Hold and tap `LMB` to dribble with the ball. Move the mouse to change the direction the ball is traveling.
+
 
 ## Shooting
 Use `LMB` for short passes. `MMB` is the fixed powershot. Shots are performed with a fixed strength. `RMB` is the charged powershot. Hold the button to charge up your shot. When you release it, it will perform a shot. Your model has to be close to the ball. Else it will not perform a shot.
