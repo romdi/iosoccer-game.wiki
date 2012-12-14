@@ -26,9 +26,7 @@ Use `LMB` for short passes. `MMB` is the fixed powershot. Shots are performed wi
 
 ## Ball Curving
 
-You can curve the ball when shooting by holding one or two additional keys. Holding `A` curves the ball to the left, `D` to the right. Use `Q` for backspin and `E` for topspin. You can combine two curves.
-
-If you prefer a toggle instead of holding down the buttons, type `bind Q toggle_backspin` and `bind E toggle_topspin` into the console. To get the old way back use `bind Q +backspin` and `bind E +topspin`.
+You can curve the ball when shooting by holding one or two additional keys. Holding `A` curves the ball to the right, `D` to the left.
 
 ## Headers
 
