@@ -43,7 +43,7 @@ Slide tackles can be performed by holding `CTRL` and one of the shot buttons. A 
 
 Outside his penalty box, a goal keeper has the same moves as a field player.
 
-Inside the box, keepers can dive left, right, forward by holding the `W` key and pressing `SPACE`.
+Inside the box, keepers can dive left, right, forward by holding the respectively keys and pressing `SPACE`.
 
 By holding a shot button at the same time, the keeper will try to catch an approaching ball. The ball can only be caught if it's under a certain speed threshold. Balls which are too fast, but can still be reached by the keeper, will be deflected in the direction the keeper is looking, at a slightly reduced speed. When diving backwards on a lob ball, the keeper will try to punch it over the cross bar instead.
 
