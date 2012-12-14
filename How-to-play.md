@@ -21,7 +21,8 @@ Stamina will automatically recover when running, walking or standing still. Stan
 Hold `LMB` to dribble with the ball. Move the mouse to change the direction the ball is traveling.
 
 ## Shooting
-Use `LMB` for short passes, since it doesn't use up stamina. `RMB` is the fixed powershot. Shots are performed with a fixed strength, similar to IOS B1. For a variable strength powershot, use the mouse wheel to set the strength. You can see the powershot bar moving on the bottom right on the stamina bar. Use `MMB` to perform a variable powershot.
+Use `LMB` for short passes. `MMB` is the fixed powershot. Shots are performed with a fixed strength. `RMB` is the charged powershot. Hhold `RMB` to charge up your shot. When you release it, it will perform a shot. Your model has to be close to the ball. Else it will not perform a shot.
+ 
 
 ## Ball Curving
 
