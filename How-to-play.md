@@ -25,7 +25,7 @@ Use `LMB` for short passes. `RMB` is the charged powershot. Hold the button to c
 
 ## Ball Curving
 
-You can curve the ball when shooting by holding one or two additional keys. Holding `A` curves the ball to the right, `D` to the left.
+You can curve the ball when shooting or heading by holding one or two additional keys. Holding `A` curves the ball to the right, `D` to the left.
 
 ## Headers
 
