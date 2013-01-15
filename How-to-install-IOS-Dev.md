@@ -1,7 +1,7 @@
 # How to install IOS Dev
 ## First time installation
 1. Download `Source SDK Base 2007`:   
-Go to your `Steam Library` and click the drop down menu next to the search box under the word `LIBRARY`.  
+Go to your `Steam Library` and click the drop down menu next to the search box under the word `LIBRARY`. It probably says `ALL GAMES`for you.
 Select `Tools` and look for `Source SDK Base 2007` in the list. Right-click and select `Install Game...`.
 
 2. Run `Source SDK Base 2007` once.  
@@ -21,6 +21,8 @@ To make sure you extracted it into the right folder, check if the path to your `
 
 ## Keeping it up-to-date
 
-To keep up with changes, regularly check the topic in the `IRC channel #ios.dev on Quakenet` for the last time files were updated.  
-Only download files which are newer than yours and put them in their respective folder.  
-Overwrite old files. (do not forget to click on `Yes to all`) You have to close IOS before replacing the files. Restarting Steam is not required.
+If you encounter an error when trying to connect to a server, there probably has been an update.  
+
+Close IOS, download the updated files from https://dl.dropbox.com/u/14644518/ios_dev_update.zip and follow the steps described in point 4. Restarting Steam is not required.  
+
+Note that the link url always stays the same and isn't an indicator whether there has been an update or not.
