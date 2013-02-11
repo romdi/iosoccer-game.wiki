@@ -8,9 +8,8 @@ Select `Tools` and look for `Source SDK Base 2007` in the list. Right-click and 
 Let it load until you see the main menu, then click `Quit`. Some people need to do this to be able to run `ios_dev`, so just run it to be on the safe side.
 
 3. Download the following two files:
-
-- http://dl.dropbox.com/u/14644518/ios_dev.7z
-- https://dl.dropbox.com/u/14644518/ios_dev_update.7z
+  - http://dl.dropbox.com/u/14644518/ios_dev.7z
+  - https://dl.dropbox.com/u/14644518/ios_dev_update.7z
 
 3. Extract (Using 7-Zip or WinRAR) `ios_dev.7z` into your `sourcemods` folder (e.g. `C:\Program Files\Steam\steamapps\sourcemods\`).  
 To make sure you extracted it into the right folder, check if the path to your `maps` folder looks similar to this:   `C:\Program Files\Steam\steamapps\sourcemods\ios_dev\maps`.
