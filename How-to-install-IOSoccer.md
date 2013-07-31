@@ -8,13 +8,13 @@ Select `Tools` and look for `Source SDK Base 2007` in the list. Right-click and 
 Let it load until you see the main menu, then click `Quit`. Some people need to do this to be able to run `ios_dev`, so just run it to be on the safe side.
 
 3. Download the following two files:
-  * http://dl.dropbox.com/u/14644518/ios_dev.7z
-  * http://dl.dropbox.com/u/14644518/ios_dev_update.7z
+  * http://dl.dropbox.com/u/14644518/iosoccer.7z
+  * http://dl.dropbox.com/u/14644518/iosoccer.7z
 
-3. Extract (Using 7-Zip or WinRAR) `ios_dev.7z` into your `sourcemods` folder (e.g. `C:\Program Files\Steam\steamapps\sourcemods\`).  
-To make sure you extracted it into the right folder, check if the path to your `maps` folder looks similar to this:   `C:\Program Files\Steam\steamapps\sourcemods\ios_dev\maps`.
+3. Extract (Using 7-Zip or WinRAR) `iosoccer.7z` into your `sourcemods` folder (e.g. `C:\Program Files\Steam\steamapps\sourcemods\`).  
+To make sure you extracted it into the right folder, check if the path to your `maps` folder looks similar to this:   `C:\Program Files\Steam\steamapps\sourcemods\iosoccer\maps`.
 
-4. Unpack `ios_dev_update.7z` into your `sourcemods` folder too. Replace existing files. (If it ask for overwriting, click on `Yes to all`!)
+4. Unpack `iosoccer_update.7z` into your `sourcemods` folder too. Replace existing files. (If it ask for overwriting, click on `Yes to all`!)
 
 5. Restart Steam. The mod should now show up in your game list.
 
@@ -22,6 +22,6 @@ To make sure you extracted it into the right folder, check if the path to your `
 
 If you encounter an error when trying to connect to a server, there probably has been an update.  
 
-Close IOS, download the updated files from https://dl.dropbox.com/u/14644518/ios_dev_update.7z and follow the steps described in point 4. Restarting Steam is not required.  
+Close IOS, download the updated files from https://dl.dropbox.com/u/14644518/iosoccer_update.7z and follow the steps described in point 4. Restarting Steam is not required.  
 
 Note that the link url always stays the same and isn't an indicator whether there has been an update or not.
