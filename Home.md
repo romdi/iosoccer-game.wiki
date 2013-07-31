@@ -1,4 +1,4 @@
-[[How to install IOS Dev]]
+[[How to install IOSoccer]]
 
 [[How to play]]
 
