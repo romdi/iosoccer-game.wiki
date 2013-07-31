@@ -1,4 +1,4 @@
-## First time installation
+### First time installation
 1. Download `Source SDK Base 2007`:   
 Go to your `Steam Library` and click the drop down menu next to the search box under the word `LIBRARY`. It probably says `ALL GAMES`for you.
 Select `Tools` and look for `Source SDK Base 2007` in the list. Right-click and select `Install Game...`.
@@ -17,7 +17,7 @@ To make sure you extracted it into the right folder, check if the path to your `
 
 5. Restart Steam. The mod should now show up in your game list.
 
-## Keeping it up-to-date
+### Keeping it up-to-date
 
 If you encounter an error when trying to connect to a server, there probably has been an update.  
 
