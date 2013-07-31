@@ -1,4 +1,3 @@
-# How to install IOS Dev
 ## First time installation
 1. Download `Source SDK Base 2007`:   
 Go to your `Steam Library` and click the drop down menu next to the search box under the word `LIBRARY`. It probably says `ALL GAMES`for you.
