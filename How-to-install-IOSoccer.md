@@ -1,5 +1,5 @@
 1. Download `Source SDK Base 2007`:   
-Go to your `Steam Library` and click the drop down menu next to the search box under the word `LIBRARY`. It probably says `ALL GAMES`for you.
+Go to your `Steam Library` and click the drop down menu next to the search box under the word `LIBRARY`. It probably says `ALL GAMES` for you.
 Select `Tools` and look for `Source SDK Base 2007` in the list. Right-click and select `Install Game...`.
 
 2. Run `Source SDK Base 2007` once.  
