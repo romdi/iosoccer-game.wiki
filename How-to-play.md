@@ -1,5 +1,4 @@
 ## Glossary
-
 `LMB = Left Mouse Button`,
 `RMB = Right Mouse Button`,
 `MMB = Middle Mouse Button`
