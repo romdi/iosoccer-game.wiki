@@ -2,6 +2,11 @@
 `LMB = Left Mouse Button`,
 `RMB = Right Mouse Button`,
 `MMB = Middle Mouse Button`
+`W = Run forward`
+`S = Run backwards`
+`A = Run left side`
+`D = Run right side`
+`C = Walking`
 
 ## Joining a match
 After joining a server press `TAB` to open the match menu.
@@ -20,7 +25,7 @@ Stamina will automatically recover when running, walking or standing still.
 Hold and tap `LMB` to dribble with the ball. Move the mouse to change the direction the ball is traveling.
 
 ## Shooting
-`RMB` is the charged powershot. Hold the button to charge up your shot. When you release it, it will perform a shot. Your model has to be close to the ball. Else it will not perform a shot. `MMB` is the fixed powershot. Shots are performed with a fixed strength.
+`RMB` is the charged powershot. Hold the button to charge up your shot. When you release it, it will perform a shot. Your model has to be close to the ball. Else it will not perform a shot.
 
 ## Headers
 
@@ -32,7 +37,7 @@ You can curve the ball when shooting or heading by holding one or two additional
 
 ## Special Moves
 
-To do a volley shot, press `SPACE` and `RMB` when the ball is at hip height.
+To do a volley shot, press release `RMB` charge when the ball is at hip height.
 
 Diving headers can be performed in the opponent's penalty box by holding `RMB` without jumping when the ball is at head height.
 
