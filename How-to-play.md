@@ -2,11 +2,6 @@
 `LMB = Left Mouse Button`,
 `RMB = Right Mouse Button`,
 `MMB = Middle Mouse Button`
-`W = Run forward`
-`S = Run backwards`
-`A = Run left side`
-`D = Run right side`
-`C = Walking`
 
 ## Joining a match
 After joining a server press `TAB` to open the match menu.
