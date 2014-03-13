@@ -13,7 +13,7 @@ Run with the `WASD` keys.
 Walk by holding `C` while running.
 You can sprint by holding `SHIFT` while running forward.
 Press `SPACE` to jump and `CTRL` to slide tackle.
-Your stamina bar can be seen on the bottom right of the screen. Sprinting and jumping (while moving) use up stamina.
+Your stamina bar can be seen on the bottom right of the screen. Sprinting use up stamina.
 Stamina will automatically recover when running, walking or standing still.
 
 ## Dribbling
