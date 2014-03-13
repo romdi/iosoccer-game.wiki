@@ -20,7 +20,7 @@ Stamina will automatically recover when running, walking or standing still.
 Hold and tap `LMB` to dribble with the ball. Move the mouse to change the direction the ball is traveling.
 
 ## Shooting
-Use `LMB` for short passes. `RMB` is the charged powershot. Hold the button to charge up your shot. When you release it, it will perform a shot. Your model has to be close to the ball. Else it will not perform a shot. `MMB` is the fixed powershot. Shots are performed with a fixed strength.
+`RMB` is the charged powershot. Hold the button to charge up your shot. When you release it, it will perform a shot. Your model has to be close to the ball. Else it will not perform a shot. `MMB` is the fixed powershot. Shots are performed with a fixed strength.
 
 ## Headers
 
@@ -44,7 +44,10 @@ Outside his penalty box, a goal keeper has the same moves as a field player.
 
 Inside the box, keepers can dive left, right, forward by holding the respectively keys and pressing `SPACE`.
 
-By holding a shot button at the same time, the keeper will try to catch an approaching ball. The ball can only be caught if it's under a certain speed threshold. Balls which are too fast, but can still be reached by the keeper, will be deflected in the direction the keeper is looking, at a slightly reduced speed. When diving backwards on a lob ball, the keeper will try to punch it over the cross bar instead.
+By holding a shot button at the same time, the keeper will try to catch an approaching ball. The ball can only be caught if it's under a certain speed threshold. Balls which are too fast, but can still be reached by the keeper, will be deflected in the direction the keeper is looking, at a slightly reduced speed. 
+
+You can dive forward to grab the earlier than the opponent's player by using `W` + `CTRL`.
+Also you can dive backwards by using `S` + `CTRL`. When diving backwards on a lob ball, the keeper will try to punch it over the cross bar instead.
 
 If the ball comes directly to you at chest height, just hold a shot button to catch or deflect it.
 
