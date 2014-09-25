@@ -69,4 +69,6 @@ For bench there is also a collective way to bench players. By doing `benchall 0`
 
 - `mp_botkeepers 0-1` to enable or disable botkeepers. 0 disables and 1 enables.
 
+- `mp_maxplayers 1-11` the maximum amount of players on each side.
+
 - `say` for chatting as console. Mostly known as 'Stadium Announcer'.
