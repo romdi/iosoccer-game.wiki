@@ -63,6 +63,11 @@ First type `users` to check the userid of a particular player. It's the 2nd numb
 Follow that by doing either `benchid [userid]` or `kickid [userid]`.
 For bench there is also a collective way to bench players. By doing `benchall 0` to bench everyone who is on the pitch. `benchall 1` benches all home team. `benchall 2` benches all away team.
 
+## Player rotation
+Type `sv_playerrotation_enabled 0-1` to enable or disable player rotation. 0 disables and 1 enables. Default is 0.
+
+After that you put in `sv_playerrotation_minutes [minutes]` so for example in a 3v3 you mostly do `sv_playerrotation_minutes 30,60` so the players will rotate when minute 30:00 and 60:00 starts.
+
 ## Other useful commands
 - `sv_restart -1 or [minutes]` for warm-up mode. -1 is unlimited unless autostartmatch is on.
 
