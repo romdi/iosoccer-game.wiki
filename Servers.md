@@ -72,3 +72,5 @@ For bench there is also a collective way to bench players. By doing `benchall 0`
 - `mp_maxplayers 1-11` the maximum amount of players on each side.
 
 - `say` for chatting as console. Mostly known as 'Stadium Announcer'.
+
+- `quit` to restart the server.
