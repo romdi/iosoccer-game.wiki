@@ -108,3 +108,6 @@ Rotation is to rotate the prop itself. Outside tubes there is not really a need 
 For removing a prop you have to look at the selected prop you wish to remove and do the following command `deleteprop 1-4`. To delete all your props you do `deleteprop -1`.
 
 Again for `createprop` and `deleteprop` there is **NO RCON** needed.
+
+#All the configs are fucked!!! What to do???
+Simple 2 options. Either do `exec shared_server.cfg` to rollback the original configs that are set or simply restart the server by doing `quit` and rejoin the server some seconds later.
