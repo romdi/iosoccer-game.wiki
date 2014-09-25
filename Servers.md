@@ -43,4 +43,4 @@ Servers outside Europe. At the moment we only have Chicago and Los Angeles.<br> 
 
 # Use of Admin
 
-First you have to active admin by typing `rcon_password [RCON]` in console. So for example if the RCON password is 'romdi' you fill in `rcon_password romdi` .
+First you have to active admin by typing `rcon_password [RCON]` in console. So for example if the RCON password is 'romdi' you fill in `rcon_password romdi`.
