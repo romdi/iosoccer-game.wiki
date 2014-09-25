@@ -58,8 +58,9 @@ Use `mp_teamkits` to check what list is available in the server.
 After that you do `mp_teamkits [number] [number]` by selecting 2 kits.<br> The first number is obviously the home team in-game. **(SO NOT THE KITS)**
 
 ## Bench and kick
-First type `users` to check the userid of a particular player. It's the 2nd number that you see. So if you see something like '3:69' the ID is 69. Follow that by doing either `benchid [userid]` or `kickid [userid]`.
+First type `users` to check the userid of a particular player. It's the 2nd number that you see. So if you see something like '3:69' the ID is 69. 
 
+Follow that by doing either `benchid [userid]` or `kickid [userid]`.
 For bench there is also a collective way to bench players. By doing `benchall 0` to bench everyone who is on the pitch. `benchall 1` benches all home team. `benchall 2` benches all away team.
 
 ## Other useful commands
@@ -80,5 +81,9 @@ For bench there is also a collective way to bench players. By doing `benchall 0`
 ## Player model scale
 You can make your model look smaller of bigger by doing `mp_player_model_scale [userid] [size 1-255]`. Default size is 100.
 
+First type `users` to check the userid of a particular player. It's the 2nd number that you see. So if you see something like '3:69' the ID is 69. 
+
 ## Props
 First you have to activate to gain permission to use props by doing `sv_propcreation [userid] [allowed 0/1]` 0 is not allowed and 1 is allowed.
+
+First type `users` to check the userid of a particular player. It's the 2nd number that you see. So if you see something like '3:69' the ID is 69. 
