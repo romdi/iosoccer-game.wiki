@@ -4,7 +4,7 @@ As of October 2014 there are 10 servers which are seperated in 4 parts.
 Amsterdam #1 - 188.142.102.91:27016<br>
 Amsterdam #2 - 188.142.102.91:27029<br>
 Amsterdam #3 - 188.142.102.91:27036<br>
-Amsterdam #4 - 188.142.102.91:27019
+Amsterdam #4 - 188.142.102.91:27019<br>
 
 **Primary:**<br>
 Amsterdam #5 - 94.75.192.199:27029<br>
