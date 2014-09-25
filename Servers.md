@@ -35,7 +35,7 @@ Servers from Amsterdam, the Netherlands that are the 'default' servers of IOSocc
 
 # Secondary
 
-Servers outside Amsterdam but still in range.<br> Mostly servers from London, Paris, Frankfurt, Madrid, Istanbul or rest of Europe.
+Servers outside Amsterdam but still in range. (under 100 latency from Amsterdam)<br> Mostly servers from London, Paris, Frankfurt, Madrid, Istanbul, Moscow or rest of Europe.
 
 # International
 
