@@ -115,4 +115,4 @@ Again for `createprop` and `deleteprop` there is **NO RCON** needed.
 Simple, 2 options. Either do `exec shared_server.cfg` to rollback the original configs that are set or simply restart the server by doing `quit` and rejoin the server some seconds later.
 
 #Questions, suggestions or critiques
-pm `iranisan24` on IRC or Steam ;)
+pm `iranian24` on IRC or Steam ;)
