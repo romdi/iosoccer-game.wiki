@@ -44,13 +44,11 @@ Servers outside Europe. At the moment we only have Chicago and Los Angeles.<br> 
 # Use of Admin
 
 ## Activate
-
 First you have to active admin by typing `rcon_password [RCON]` in console.<br> So for example if the RCON password is 'romdi' you fill in `rcon_password romdi`. After activation you **ALWAYS** have to start with `rcon` before making a command.
 
 ## Map change
-
-changelevel
+Currently there is only 3 maps. ioss_7v7iran_v28, ioss_b2_stanga_v7 and ioss_training_b8.
+By doing `changelevel [mapname]` the map will be loaded.
 
 ## Configs
-
 We have 3 sort of configs. Match, street and training. All 3 of them you activate the same name
