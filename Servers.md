@@ -1,3 +1,5 @@
+# Intro
+
 Hello IOS community,
 
 To avoid players having problems without having any admin and SourceMod not being optimized to use for example the kits list I have decided to change the 'system' of servers and admin to optimize players able to use whenever needed.
