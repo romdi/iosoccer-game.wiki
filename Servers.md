@@ -40,3 +40,7 @@ Servers outside Amsterdam but still in range. (under 100 latency from Amsterdam)
 # International
 
 Servers outside Europe. At the moment we only have Chicago and Los Angeles.<br> New York City is likely the next one.
+
+# Use of Admin
+
+First you have to active admin by doing `rcon_password [RCON]`
