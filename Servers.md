@@ -1,3 +1,7 @@
+Hello IOS community,
+
+To avoid players having problems without having any admin and SourceMod not being optimized to use for example the kits list I have decided to change the 'system' of servers and admin to optimize players able to use whenever needed.
+
 As of October 2014 there are 10 servers which are seperated in 4 parts.
 
 **Personal:**<br>
