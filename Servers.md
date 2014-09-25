@@ -74,3 +74,8 @@ For bench there is also a collective way to bench players. By doing `benchall 0`
 - `say` for chatting as console. Mostly known as 'Stadium Announcer'.
 
 - `quit` to restart the server.
+
+# Miscellaneous
+
+## Player model scale
+You can make your model look smaller of bigger by doing `mp_player_model_scale [userid] [size 1-255]`. Size 100 is the default.
