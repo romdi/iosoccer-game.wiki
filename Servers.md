@@ -78,4 +78,7 @@ For bench there is also a collective way to bench players. By doing `benchall 0`
 # Miscellaneous
 
 ## Player model scale
-You can make your model look smaller of bigger by doing `mp_player_model_scale [userid] [size 1-255]`. Size 100 is default.
+You can make your model look smaller of bigger by doing `mp_player_model_scale [userid] [size 1-255]`. Default size is 100.
+
+## Props
+First you have to activate to gain permission to use props by doing `sv_propcreation [userid] [allowed 0/1]` 0 is not allowed and 1 is allowed.
