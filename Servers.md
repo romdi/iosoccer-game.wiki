@@ -1,7 +1,6 @@
 As of October 2014 there are 10 servers which are seperated in 4 parts.
 
-**Personal:**
-
+# **Personal:**
 
 Amsterdam #1 - 188.142.102.91:27016
 Amsterdam #2 - 188.142.102.91:27029
