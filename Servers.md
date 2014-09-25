@@ -81,9 +81,9 @@ For bench there is also a collective way to bench players. By doing `benchall 0`
 ## Player model scale
 You can make your model look smaller of bigger by doing `mp_player_model_scale [userid] [size 1-255]`. Default size is 100.
 
-First type `users` to check the userid of a particular player. It's the 2nd number that you see. So if you see something like '3:69' the ID is 69. 
+To check what userid a player type in consolke `users` to check the userid of a particular player. It's the 2nd number that you see. So if you see something like '3:69' the ID is 69. 
 
 ## Props
 First you have to activate to gain permission to use props by doing `sv_propcreation [userid] [allowed 0/1]` 0 is not allowed and 1 is allowed.
 
-First type `users` to check the userid of a particular player. It's the 2nd number that you see. So if you see something like '3:69' the ID is 69. 
+To check what userid a player type in consolke `users` to check the userid of a particular player. It's the 2nd number that you see. So if you see something like '3:69' the ID is 69. 
