@@ -109,5 +109,5 @@ For removing a prop you have to look at the selected prop you wish to remove and
 
 Again for `createprop` and `deleteprop` there is **NO RCON** needed.
 
-#All the configs are fucked!!! What to do???
+#All the configs are fucked!!! What now???
 Simple 2 options. Either do `exec shared_server.cfg` to rollback the original configs that are set or simply restart the server by doing `quit` and rejoin the server some seconds later.
