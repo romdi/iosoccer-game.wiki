@@ -33,7 +33,7 @@ Perhaps the biggest change is that there will be a server for every team. In thi
 
 # Primary
 
-Servers from Amsterdam, the Netherlands that are the default servers of IOSocccer. Mainly because network wise Amsterdam is the center of Europe.<br> League, Cup and other big event matches are being played here.
+Servers from Amsterdam that are the default servers of IOSocccer. Mainly because network wise Amsterdam is the center of Europe.<br> League, Cup and other big event matches are being played here.
 
 # Secondary
 
@@ -41,7 +41,7 @@ Servers outside Amsterdam but still in range. (under 100 latency from Amsterdam)
 
 # International
 
-Servers outside Europe. At the moment we only have Chicago and Los Angeles.<br> New York City is likely the next one.
+Servers outside Europe. (over 100 latency from Amsterdam) At the moment we only have Chicago and Los Angeles.<br> New York City is likely the next one.
 
 # Use of Admin
 
