@@ -37,11 +37,11 @@ Servers from Amsterdam that are the default servers of IOSocccer. Mainly because
 
 # Secondary
 
-Servers outside Amsterdam but still in range. (under 100 latency from Amsterdam)<br><br> Mostly servers from London, Paris, Frankfurt, Madrid, Istanbul, Moscow or rest of Europe.
+Servers outside Amsterdam but still in range. (under 100 latency from Amsterdam)<br> Mostly servers from London, Paris, Frankfurt, Madrid, Istanbul, Moscow or rest of Europe.
 
 # International
 
-Servers outside Europe. (over 100 latency from Amsterdam)<br> At the moment we only have Chicago and Los Angeles.<br> New York City is likely the next one.
+Servers outside Europe. (over 100 latency from Amsterdam)<br> At the moment we only have Chicago and Los Angeles. New York City is likely the next one.
 
 # Use of Admin
 
