@@ -81,6 +81,8 @@ After that you put in `sv_playerrotation_minutes [minutes]` so for example in a 
 
 - `mp_maxplayers 1-11` the maximum amount of players on each side.
 
+- `mp_offside 0-1` for offside. 0 disables and 1 enables offside. KA Soccer players can use this...
+
 - `say` for chatting as console. Mostly known as 'Stadium Announcer'.
 
 - `quit` to restart the server.
