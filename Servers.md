@@ -51,4 +51,4 @@ Currently there is only 3 maps. ioss_7v7iran_v28, ioss_b2_stanga_v7 and ioss_tra
 By doing `changelevel [mapname]` the map will be loaded.
 
 ## Configs
-We have 3 sort of configs. Match, street and training. All 3 of them you activate the same name
+We have 3 sort of configs: match.cfg, street.cfg and training.cfg.<br> To activate them simply do `exec [cfg]`.
