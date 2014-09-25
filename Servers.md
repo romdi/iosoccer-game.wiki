@@ -95,3 +95,5 @@ Zoffset is basically the height of the prop you are going to put. Most recommend
 Rotation is to rotate the prop itself. Outside tubes there is not really a need to use rotation at all.<br>
 
 For removing a prop you have to look at the selected prop you wish to remove and do the following command `deleteprop 1-4`. To delete all your props you do `deleteprop -1`.
+
+Again for `createprop` and `deleteprop` there is **NO RCON** needed.
