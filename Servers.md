@@ -50,5 +50,9 @@ First you have to active admin by typing `rcon_password [RCON]` in console.<br> 
 Currently there is only 3 maps. ioss_7v7iran_v28, ioss_b2_stanga_v7 and ioss_training_b8.
 By doing `changelevel [mapname]` the map will be loaded.
 
-## Configs
+## Config
 We have 3 sort of configs: match.cfg, street.cfg and training.cfg.<br> To activate them simply do `exec [cfg]`.
+
+## Kits
+Use `mp_teamkits` to check what list is available in the server.
+After that you do `mp_teamkits [number] [number]` by selecting 2 kits. The first one is obviously the home team in-game. (SO NOT THE KITS)
