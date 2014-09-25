@@ -10,7 +10,7 @@ Each part has different RCON passwords. Personal servers have all different RCON
 **Personal:**<br>
 Amsterdam #1 - 188.142.102.91:27016 (NextGen F.C.)<br>
 Amsterdam #2 - 188.142.102.91:27029 (Grasswoofers)<br>
-Amsterdam #3 - 188.142.102.91:27036 (AllStars<br>
+Amsterdam #3 - 188.142.102.91:27036 (AllStars)<br>
 Amsterdam #4 - 188.142.102.91:27019 (Emile Hesekey Acad.)<br>
 
 **Primary:**<br>
