@@ -90,8 +90,8 @@ To check what userid a player type in console `users` to check the userid of a p
 
 After you gave yourself or someone else permission you DO NOT use the RCON anymore but just type normally `createprop [1-4] [zoffset] [rotation]`.
 
-For the props the following are: 1 cones, 2 thin wall, 3 wide wall, 4 tube.<br>
+The props are the following are: 1 cones, 2 thin wall, 3 wide wall, 4 tube.<br>
 Zoffset is basically the height of the prop you are going to put. Most recommend zoffset for cones are +15 which makes it perfect on the ground.<br>
 Rotation is to rotate the prop itself. Outside tubes there is not really a need to use rotation at all.<br>
 
-To delete a prop you have to look at it and do the following command `deleteprop 1-4`. To delete all your props you do `deleteprop -1`.
+For removing a prop you have to look at it and do the following command `deleteprop 1-4`. To delete all your props you do `deleteprop -1`.
