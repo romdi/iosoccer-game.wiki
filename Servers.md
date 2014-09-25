@@ -58,4 +58,6 @@ Use `mp_teamkits` to check what list is available in the server.
 After that you do `mp_teamkits [number] [number]` by selecting 2 kits.<br> The first number is obviously the home team in-game. **(SO NOT THE KITS)**
 
 ## Other useful commands
-- `sv_singlekeeper 0/1/2` to activate singlekeeper. 0 will disable singlekeeper, 1 activates but does not block the empty keeper spot. 2 does block the empty keeper spot. Default is 0.
+- `sv_singlekeeper 0-2` to activate singlekeeper. 0 will disable singlekeeper, 1 activates but does not block the empty keeper spot. 2 does block the empty keeper spot. Default is 0.
+
+- `mp_pitchtexture 0-7` to change pitch texture. 0 and 1 are bright, 2 astro, 3 snow, 4-5 darker, 6 mud and 7 sand.
