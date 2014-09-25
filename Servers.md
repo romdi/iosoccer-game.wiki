@@ -88,4 +88,8 @@ First you have to activate to gain permission to use props by doing `sv_propcrea
 
 To check what userid a player type in console `users` to check the userid of a particular player. It's the 2nd number that you see. So if you see something like '3:69' the ID is 69. 
 
-After you gave yourself or someone else permission you DO NOT use the RCON anymore but just type normally `createprop`.
+After you gave yourself or someone else permission you DO NOT use the RCON anymore but just type normally `createprop [1-4] [zoffset] [rotation]`.
+
+For the props the following are: 1 cones, 2 thin wall, 3 wide wall, 4 tube. 
+Zoffset is basically the height of the prop you are going to put. Most recommend zoffset for cones are +15 which makes it perfect on the ground.
+Rotation is to rotate the prop itself. Outside tubes there is not really a need to use rotation at all.
