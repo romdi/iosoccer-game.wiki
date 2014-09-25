@@ -87,3 +87,5 @@ To check what userid a player type in console `users` to check the userid of a p
 First you have to activate to gain permission to use props by doing `sv_propcreation [userid] [allowed 0-1]` 0 is not allowed and 1 is allowed.
 
 To check what userid a player type in console `users` to check the userid of a particular player. It's the 2nd number that you see. So if you see something like '3:69' the ID is 69. 
+
+After you gave yourself or someone else permission you DO NOT use the RCON anymore but just type normally `createprop`.
