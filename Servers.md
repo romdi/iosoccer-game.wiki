@@ -64,6 +64,10 @@ Follow that by doing either `benchid [userid]` or `kickid [userid]`.
 For bench there is also a collective way to bench players. By doing `benchall 0` to bench everyone who is on the pitch. `benchall 1` benches all home team. `benchall 2` benches all away team.
 
 ## Other useful commands
+- `sv_restart -1 or [minutes]` for warm-up mode. -1 is unlimited unless 'autostartmatch' is on.
+
+- `sv_autostartmatch 0-1` to autostart the game when all players are on the pitch. This will only work when all the players are moving in a stretch of time. Notice that autostartmatch will work with all players -1 if singlekeeper is activated!
+
 - `sv_singlekeeper 0-2` to activate singlekeeper. 0 will disable singlekeeper, 1 activates but does not block the empty keeper spot. 2 does block the empty keeper spot. Default is 0.
 
 - `mp_pitchtexture 0-7` to change pitch texture. 0 and 1 are bright, 2 astro, 3 snow, 4 and 5 dark, 6 mud and 7 sand. Default is 0.
