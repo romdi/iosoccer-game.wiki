@@ -67,4 +67,6 @@ For bench there is also a collective way to bench players. By doing `benchall 0`
 
 - `mp_pitchtexture 0-7` to change pitch texture. 0 and 1 are bright, 2 astro, 3 snow, 4 and 5 dark, 6 mud and 7 sand. Default is 0.
 
+- `mp_botkeepers 0-1` to enable or disable botkeepers. 0 disables and 1 enables.
+
 - `say` for chatting as console. Mostly known as 'Stadium Announcer'.
