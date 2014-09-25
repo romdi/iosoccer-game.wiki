@@ -66,3 +66,5 @@ For bench there is also a collective way to bench players. By doing `benchall 0`
 - `sv_singlekeeper 0-2` to activate singlekeeper. 0 will disable singlekeeper, 1 activates but does not block the empty keeper spot. 2 does block the empty keeper spot. Default is 0.
 
 - `mp_pitchtexture 0-7` to change pitch texture. 0 and 1 are bright, 2 astro, 3 snow, 4 and 5 dark, 6 mud and 7 sand. Default is 0.
+
+- `say` for chatting as console. Mostly known as 'Stadium Announcer'.
