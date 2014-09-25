@@ -45,7 +45,7 @@ Servers outside Europe. At the moment we only have Chicago and Los Angeles.<br> 
 
 ## Activate
 
-First you have to active admin by typing `rcon_password [RCON]` in console.<br> So for example if the RCON password is 'romdi' you fill in `rcon_password romdi`. After activation you **ALWAYS** have to start with `rcon`. Before making a command.
+First you have to active admin by typing `rcon_password [RCON]` in console.<br> So for example if the RCON password is 'romdi' you fill in `rcon_password romdi`. After activation you **ALWAYS** have to start with `rcon` before making a command.
 
 ## Map change
 
