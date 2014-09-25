@@ -27,7 +27,7 @@ Los Angeles #1 - 23.89.140.234:27029<br>
 
 # Personal
 
-Perhaps the biggest change is that there will be a server for every team. In this way all players in the team are able to do things with the server they 'have'. Mostly you have to ask the RCON password by your captain who I already give from the beginning. All 4 personal servers have the same location so they hardly differ from each other.
+Perhaps the biggest change is that there will be a server for every team. In this way all players in the team are able to do things with the server they 'have'. Mostly you have to ask the RCON password by your captain who I already give from the beginning.<br> All 4 personal servers have the same location so they hardly differ from each other.
 
 # Primary
 
