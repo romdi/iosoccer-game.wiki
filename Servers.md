@@ -13,7 +13,7 @@ Amsterdam #2 - 188.142.102.91:27029 (Grasswoofers)<br>
 Amsterdam #3 - 188.142.102.91:27036 (NEUTRAL)*<br>
 Amsterdam #4 - 188.142.102.91:27019 (Emile Heskeys Acad.)<br>
 
-* = Due abuse with Server #3 of AllStars the server has been neutralized.
+'*' = Due abuse with Server #3 of AllStars the server has been neutralized.
 
 **Primary:**<br>
 Amsterdam #5 - 94.75.192.199:27029<br>
