@@ -35,7 +35,7 @@ Perhaps the biggest change is that there will be a server for every team. In thi
 
 # Primary
 
-Servers from Amsterdam that are the default servers of IOSoccer. Mainly because network wise Amsterdam is the center of Europe.<br> League, Cup and other big event matches are being played here.
+Servers from Amsterdam are the default servers of IOSoccer. Mainly because network wise Amsterdam is the center of Europe.<br> League, Cup and other big event matches are being played here.
 
 # Secondary
 
