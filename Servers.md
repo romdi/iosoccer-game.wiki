@@ -10,10 +10,8 @@ Each part has different RCON passwords. Personal servers have all different RCON
 **Personal:**<br>
 Amsterdam #1 - 188.142.102.91:27016 (NextGen F.C.)<br>
 Amsterdam #2 - 188.142.102.91:27029 (Grasswoofers)<br>
-Amsterdam #3 - 188.142.102.91:27036 (NEUTRAL)**<br>
+Amsterdam #3 - 188.142.102.91:27036 (AllStars)<br>
 Amsterdam #4 - 188.142.102.91:27019 (Emile Heskeys Acad.)<br>
-
-** = Due abuse with Server #3 of AllStars the server has been neutralized.
 
 **Primary:**<br>
 Amsterdam #5 - 94.75.192.199:27029<br>
@@ -26,6 +24,7 @@ Paris #1 - 195.154.172.83:27016<br>
 **International:**<br>
 Chicago #1 - 46.21.154.203:27029<br>
 Los Angeles #1 - 23.89.140.234:27029<br>
+New York City #1 - <br>
 
 **Let me be clear that any abuse with RCON will result in a ban.**
 
