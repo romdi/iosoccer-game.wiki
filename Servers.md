@@ -24,7 +24,7 @@ Paris #1 - 195.154.172.83:27016<br>
 **International:**<br>
 Chicago #1 - 46.21.154.203:27029<br>
 Los Angeles #1 - 23.89.140.234:27029<br>
-New York City #1 - <br>
+New York City #1 - 206.221.184.242:27029<br>
 
 **Let me be clear that any abuse with RCON will result in a ban.**
 
