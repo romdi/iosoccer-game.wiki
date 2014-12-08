@@ -38,7 +38,7 @@ Servers from Amsterdam are the default servers of IOSoccer. Mainly because netwo
 
 # Secondary
 
-Servers outside Amsterdam but still in range. (under 100 latency from Amsterdam)<br> Mostly servers from London, Paris, Frankfurt, Madrid, Istanbul, Moscow or rest of Europe.
+Servers outside Amsterdam but still in range. (under 100 latency from Amsterdam)<br> Mostly servers from London, Paris, Frankfurt, Istanbul, Moscow or rest of Europe.
 
 # International
 
