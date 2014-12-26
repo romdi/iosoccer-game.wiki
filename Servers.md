@@ -4,21 +4,20 @@ Hello IOS community,
 
 To avoid players having problems without having any admin and SourceMod not being optimized to use for example the kits list I have decided to change the 'system' of servers and admin to optimize players able to use whenever needed. 
 
-As of December 2014 there are 11 servers which are seperated in 4 parts.
+As of January 2014 there are 12 servers which are seperated in 3 parts.
 Each part has different RCON passwords. Personal servers have all different RCON passwords.
 
-**Personal:**<br>
-Amsterdam #1 - 188.142.102.91:27016 (NextGen F.C.)<br>
-Amsterdam #2 - 188.142.102.91:27029 (Grasswoofers)<br>
-Amsterdam #3 - 188.142.102.91:27036 (AllStars and Shall We Score)<br>
-Amsterdam #4 - 188.142.102.91:27019 (Emile Heskeys Acad.)<br>
-
 **Primary:**<br>
-Amsterdam #5 - 94.75.192.199:27029<br>
-Amsterdam #6 - 188.142.102.91:27131<br>
+Amsterdam #1 - 188.142.102.91:27016<br>
+Amsterdam #2 - 188.142.102.91:27029<br>
+Amsterdam #3 - 188.142.102.91:27036<br>
+Amsterdam #4 - 188.142.102.91:27019<br>
+Amsterdam #5 - 188.142.102.91:27131<br>
+Amsterdam #6 - 94.75.192.199:27029<br>
 
 **Secondary:**<br>
 London #1 - 77.246.174.116:27016<br>
+London #2 - 88.150.176.82:27035<br>
 Paris #1 - 195.154.172.83:27016<br>
 
 **International:**<br>
