@@ -4,9 +4,6 @@ Hello IOS community,
 
 To avoid players having problems without having any admin and SourceMod not being optimized to use for example the kits list I have decided to change the 'system' of servers and admin to optimize players able to use whenever needed. 
 
-As of January 2014 there are 12 servers which are seperated in 3 parts.
-Each part has different RCON passwords. Personal servers have all different RCON passwords.
-
 **Primary:**<br>
 Amsterdam #1 - 188.142.102.91:27016<br>
 Amsterdam #2 - 188.142.102.91:27029<br>
