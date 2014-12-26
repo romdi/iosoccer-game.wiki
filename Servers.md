@@ -27,10 +27,6 @@ New York #1 - 206.221.184.242:27029<br>
 
 **Let me be clear that any abuse with RCON will result in a ban.**
 
-# Personal
-
-Perhaps the biggest change is that there will be a server for every team. In this way all players in the team are able to do things with the server they 'have'. Mostly you have to ask the RCON password by your captain who I already give from the beginning.<br> All 4 personal servers have the same location so they hardly differ from each other.
-
 # Primary
 
 Servers from Amsterdam are the default servers of IOSoccer. Mainly because network wise Amsterdam is the center of Europe.<br> League, Cup and other big event matches are being played here.
