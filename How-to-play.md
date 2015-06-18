@@ -48,6 +48,37 @@ If the ball comes directly to you at chest height, just hold a shot button to ca
 
 To pick up balls from the ground, hold a shot button while looking down. A high ball speed might prevent you from picking it up.
 
+- Diving
+ 
+Side dive = LMB + A/D + SPACE
+Front dive = LMB + W + SPACE
+Backward dive = LMB + S + SPACE
+ 
+M1 is the first button you must hold.
+ 
+- Jumping
+ 
+Side = A/D + SPACE + LMB
+Front = W + SPACE + LMB
+Backward = S + SPACE + LMB
+ 
+You have to hold LMB as the last.
+ 
+- Rebounding
+ 
+You control your rebound with the free camera angle. First you dive and during your dive you move the camera where you want the ball to go in case it punches. The model movement has 0 effect on rebounds.
+It might very difficult in begin because you have to do it in a quick fashion but it is possible once you get used to it.
+ 
+- Dynamic diving system
+ 
+If you move a direction for at least 0.5 seconds and decide to dive at the same direction you were moving, your divespeed will increase.
+The opposite is that when you move for example left for at least 0.5 seconds and suddenly dive right, your divespeed will be lowered.
+If you stand still, then the default divespeed will count.
+ 
+- 'One on One' system
+ 
+Hold ALT which gives you an addition of +10 standing reach but reduces your speed to walking.
+You can not dive or jump while holding ALT, so you must switch quick. This only works in the penalty box.
 ## Move camera without your model moving.
 
 Type `bind E +reload` into the console. While you dribble you can press `E` when you want to look at other directions to find your teammates.
