@@ -1,8 +1,3 @@
-## Glossary
-`LMB = Left Mouse Button`,
-`RMB = Right Mouse Button`,
-`MMB = Middle Mouse Button`
-
 ## Joining a match
 After joining a server press `TAB` to open the match menu.
 There is a short delay between switching positions, to prevent players from abusing it.
