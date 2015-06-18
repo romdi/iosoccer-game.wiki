@@ -4,7 +4,7 @@
 First you have to active admin by typing `rcon_password [RCON]` in console.<br> So for example if the RCON password is 'romdi' you fill in `rcon_password romdi`.<br> After activation you **ALWAYS** have to start with `rcon` before making a command.
 
 ## Map change
-Currently there is only 3 maps. ioss_7v7iran_v28, ioss_b2_stanga_v7 and ioss_training_b8.
+Currently there are only 2 maps. ios_8v8_iran_v1 and ios_stanga_v3.
 By doing `changelevel [mapname]` the map will be loaded.
 
 ## Config
