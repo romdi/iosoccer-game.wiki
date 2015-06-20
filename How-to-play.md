@@ -19,7 +19,7 @@ Hold `RMB` to charge up the shotpower. When you release it, it will perform a sh
 
 ## Headers
 
-When the ball is near your player's head and you hold one of the shot buttons, the player will perform a header. Power headers with `RMB` are stronger than regular ones. Your player's move direction and speed is the biggest factor in controlling where the ball will go.
+When the ball is near your player's head and you hold one of the shot buttons, the player will perform a header. You can use `LMB` for a minimum power header or hold and charge up with `RMB` to increase the header strength.
 
 ## Ball Curving
 
