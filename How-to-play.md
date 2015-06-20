@@ -23,15 +23,15 @@ When the ball is near your player's head and you hold one of the shot buttons, t
 
 ## Ball Curving
 
-You can curve the ball when shooting or heading by holding one or two additional keys. Holding `A` curves the ball to the right, `D` to the left.
+You can curve the ball when shooting or heading by holding one or two additional keys. Holding `A` curves the ball to the right, `D` to the left. You can reverse this by going to IOS Settings > Gameplay > tick in `Invert the ball curl direction`.
 
 ## Special Moves
 
-To do a volley shot, press release `RMB` charge when the ball is at hip height.
+To do a volley shot, press release `RMB` charge when the ball is at hip height. Volleys will give you extra curve.
 
-Diving headers can be performed in the opponent's penalty box by holding `RMB` without jumping when the ball is at head height.
+Diving headers can be performed by holding `RMB`  and `ALT` when the ball is at head height.
 
-Slide tackles can be performed by holding `CTRL` and one of the shot buttons. A higher player speed results in a stronger shot when hitting the ball while sliding. If you hit a player instead of the ball, a foul will be given, resulting in a yellow card for you.
+Slide tackles can be performed by holding `CTRL` and one of the shot buttons. If you hit a player instead of the ball, a foul will be given, resulting in a yellow card for you.
 
 ## Goalkeeping
 
