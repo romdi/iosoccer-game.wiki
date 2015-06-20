@@ -5,17 +5,17 @@ You can take a bot keeper's position by clicking on his name in the team menu.
 
 ## Moving
 Run with the `WASD` keys.
-Walk by holding `C` while running.
-You can sprint by holding `SHIFT` while running forward.
+Walk by holding `ALT` while running.
+You can sprint by holding `SHIFT` while running.
 Press `SPACE` to jump and `CTRL` to slide tackle.
-Your stamina bar can be seen on the bottom right of the screen. Sprinting use up stamina.
+Your stamina bar can be seen on the bottom left of the screen. Sprinting use up stamina.
 Stamina will automatically recover when running, walking or standing still.
 
 ## Dribbling
-Hold and tap `LMB` to dribble with the ball. Move the mouse to change the direction the ball is traveling.
+Use LMB to dribble with the ball. Make sure you don't go look up too high, otherwise you can not control the ball.
 
 ## Shooting
-`RMB` is the charged powershot. Hold the button to charge up your shot. When you release it, it will perform a shot. Your model has to be close to the ball. Else it will not perform a shot.
+Hold `RMB` to charge up the shotpower. When you release it, it will perform a shot. Your model has to be close to the ball. Otherwise it will not work.
 
 ## Headers
 
