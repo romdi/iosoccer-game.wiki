@@ -54,8 +54,8 @@ Type `bind E +reload` into the console. While you dribble you can press `E` when
 
 During warm up, half-times, cool down and other breaks, you can create your own ball for practicing.
 
-Type `bind G createplayerball` into the console, then press `G` every time you want your ball to appear in front of you. 
+Press `Q` every time you want your ball to appear in front of you. 
 
-Type `bind F shootplayerball` into the console, shoot with your own ball and right after press `F` anytime you want to replay your shot. You can use this for training.
+Press `E` anytime you want to replay your shot.
 
 When the intermission is over, all player balls are removed.
