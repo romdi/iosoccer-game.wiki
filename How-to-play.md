@@ -1,6 +1,6 @@
 ## Joining a match
 After joining a server press `TAB` to open the match menu.
-There is a short delay between switching positions, to prevent players from abusing it.
+Select any position available and you are ready to play.
 You can take a bot keeper's position by clicking on his name in the team menu.
 
 ## Moving
