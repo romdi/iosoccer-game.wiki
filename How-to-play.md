@@ -41,18 +41,11 @@ To do a volley shot, press release `RMB` charge when the ball is at hip height. 
 #### Diving headers
 Diving headers can be performed by holding `ALT` and charge power with `RMB` when the ball is at head height.
 
-#### Bicycle kick
-
-Bicycle kick can be performed by holding `ALT` and look around 180 degree behind during that you charge up with `RMB` when the ball is close to model.
+#### Back heel pass
+Make sure the ball is behind you and hold `ALT` and look around 180 degree behind and use `LMB`.
 
 #### Fake shot
 Use the fake shot by charging with `RMB` and holding `ALT` before you release the charge shot.
-
-#### Lift up
-For lifting up the ball you have to keep the ball in front of your model and use `LMB` and holding `ALT`. If you look down during this process you lift the ball up and by looking up you can make a lob attempt.
-
-#### Rainbow flick
-In order to do the rainbow you need to put the ball behind your back, use `LMB` and hold `ALT`.
 
 #### Side dribbling
 Stay in front of the ball, hold `ALT` and use `A or D` depending what side you want to dribble.
@@ -60,11 +53,14 @@ Stay in front of the ball, hold `ALT` and use `A or D` depending what side you w
 #### Back dribbling
 Keep the ball on the side of your model, hold `ALT` and use `S`.
 
-#### Back heel pass
-Make sure the ball is behind you and hold `ALT` and look around 180 degree behind and use `LMB`.
+#### Bicycle kick
+Bicycle kick can be performed by holding `ALT` and look around 180 degree behind during that you charge up with `RMB` when the ball is close to model.
 
+#### Lift up
+For lifting up the ball you have to keep the ball in front of your model and use `LMB` and holding `ALT`. If you look down during this process you lift the ball up and by looking up you can make a lob attempt.
 
-
+#### Rainbow flick
+In order to do the rainbow you need to put the ball behind your back, use `LMB` and hold `ALT`.
 
 ## Goalkeeping
 
