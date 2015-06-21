@@ -51,11 +51,11 @@ Use the fake shot by charging with `RMB` and holding `ALT` before you release th
 
 #### Lift up
 
-Lift the ball with `LMB` and holding `ALT`. You can also do a lob attempt with this trick by looking up during the action.
+For lifting up the ball you have to keep the ball in front of your model and use `LMB` and holding `ALT`. If you look down during this process you lift the ball up and by looking up you can make a lob attempt.
 
 #### Rainbow flick
 
-In order to do the rainbow you need to put the ball behind your back, look up, use `LMB` and hold `ALT`.
+In order to do the rainbow you need to put the ball behind your back, use `LMB` and hold `ALT`.
 
 ## Goalkeeping
 
