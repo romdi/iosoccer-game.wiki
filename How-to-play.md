@@ -38,13 +38,22 @@ Slide tackles can be performed by holding `CTRL` and one of the shot buttons. If
 You have 3 sort of diving. First is the side dive where you have to use `LMB` + `A or D` + `SPACE`.
 In order to get quicker to the ball to pick up you can use front dive by using `LMB` + `W` + `SPACE`.
 As last there is a back dive to prevent a lob shot, use `LMB` + `S` + `SPACE`.
-
 The order for diving is `LMB` > `DIRECTION` > `SPACE`.
 
 If you want to jump sideways, forward and backward without diving you need to swap the orders of using it.
 Sideways jump will be `A or D` + `SPACE` + `LMB`. Forward jump is `W` + `SPACE` + `LMB`. Backward jump is `S` + `SPACE` + `LMB`.
+The order for jumping as a keeper is `DIRECTION` > `SPACE` > `LMB`.
 
-The order for jumping as a keeper is `DIRECTION` > `SPACE` > `LMB`/
+You control your rebound with the free camera angle. First you dive and during your dive you move the camera where you want the ball to go in case it punches. The model movement has 0 effect on rebounds.
+It might very difficult in begin because you have to do it in a quick fashion but that will be easier by experience.
+
+If you move a direction for at least 0.5 seconds and decide to dive at the same direction you were moving, your divespeed will increase.
+The opposite is that when you move for example left for at least 0.5 seconds and suddenly dive right, your divespeed will be lowered.
+If you stand still, then the default divespeed will count.
+
+Holding `ALT` gives you an addition standing reach but reduces your speed to walking.
+You can not dive or jump while holding ALT, so you must switch quick. This only works in the penalty box.
+This is useful for making yourself bigger. It might be hard in the beginning but by experience it will be easier.
 
 ## Gameplay during intermissions
 
