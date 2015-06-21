@@ -3,6 +3,13 @@ After joining a server press `TAB` to open the match menu.
 Select any position available and you are ready to play.
 You can take a bot keeper's position by clicking on his name in the team menu.
 
+## Gameplay during intermissions
+
+During warm up, half-times, cool down and other breaks, you can create your own ball for practicing.
+Press `Q` every time you want your ball to appear in front of you. 
+Press `E` anytime you want to replay your shot.
+When the intermission is over, all player balls are removed.
+
 ## Basics
 
 #### Moving
@@ -29,6 +36,33 @@ When the ball is near your player's head and you hold one of the shot buttons, t
 #### Ball Curving
 
 You can curve the ball when shooting or heading by holding one or two additional keys. Holding `A` curves the ball to the right, `D` to the left. You can reverse this by going to IOS Settings > Gameplay > tick in `Invert the ball curl direction`.
+
+## Goalkeeping
+
+#### Diving
+You have 3 sort of diving. First is the side dive where you have to use `LMB` + `A or D` + `SPACE`.
+In order to get quicker to the ball to pick up you can use front dive by using `LMB` + `W` + `SPACE`.
+As last there is a back dive to prevent a lob shot, use `LMB` + `S` + `SPACE`.
+The order for diving is `LMB` > `DIRECTION` > `SPACE`.
+
+#### Jumping
+If you want to jump sideways, forward and backward without diving you need to swap the orders of using it.
+Sideways jump will be `A or D` + `SPACE` + `LMB`. Forward jump is `W` + `SPACE` + `LMB`. Backward jump is `S` + `SPACE` + `LMB`.
+The order for jumping as a keeper is `DIRECTION` > `SPACE` > `LMB`.
+
+#### Rebounding
+You control your rebound with the free camera angle. First you dive and during your dive you move the camera where you want the ball to go in case it punches. The model movement has 0 effect on rebounds.
+It might very difficult in begin because you have to do it in a quick fashion but that will be easier by experience.
+
+#### Dynamic diving speed
+If you move a direction for at least 0.5 seconds and decide to dive at the same direction you were moving, your dicing speed will increase.
+The opposite is that when you move for example left for at least 0.5 seconds and suddenly dive right, your diving speed will be lowered.
+If you stand still, then the default diving speed will count.
+
+#### 1 on 1 system
+Holding `ALT` gives you an addition standing reach but reduces your speed to walking.
+You can not dive or jump while holding `ALT`, so you must switch quick. This only works in the penalty box.
+This is useful for making yourself bigger. It might be hard in the beginning but by experience it will be easier.
 
 ## Special Moves
 
@@ -61,43 +95,6 @@ For lifting up the ball you have to keep the ball in front of your model and use
 
 #### Rainbow flick
 In order to do the rainbow you need to put the ball behind your back, use `LMB` and hold `ALT`.
-
-## Goalkeeping
-
-#### Diving
-You have 3 sort of diving. First is the side dive where you have to use `LMB` + `A or D` + `SPACE`.
-In order to get quicker to the ball to pick up you can use front dive by using `LMB` + `W` + `SPACE`.
-As last there is a back dive to prevent a lob shot, use `LMB` + `S` + `SPACE`.
-The order for diving is `LMB` > `DIRECTION` > `SPACE`.
-
-#### Jumping
-If you want to jump sideways, forward and backward without diving you need to swap the orders of using it.
-Sideways jump will be `A or D` + `SPACE` + `LMB`. Forward jump is `W` + `SPACE` + `LMB`. Backward jump is `S` + `SPACE` + `LMB`.
-The order for jumping as a keeper is `DIRECTION` > `SPACE` > `LMB`.
-
-#### Rebounding
-You control your rebound with the free camera angle. First you dive and during your dive you move the camera where you want the ball to go in case it punches. The model movement has 0 effect on rebounds.
-It might very difficult in begin because you have to do it in a quick fashion but that will be easier by experience.
-
-#### Dynamic diving speed
-If you move a direction for at least 0.5 seconds and decide to dive at the same direction you were moving, your dicing speed will increase.
-The opposite is that when you move for example left for at least 0.5 seconds and suddenly dive right, your diving speed will be lowered.
-If you stand still, then the default diving speed will count.
-
-#### 1 on 1 system
-Holding `ALT` gives you an addition standing reach but reduces your speed to walking.
-You can not dive or jump while holding `ALT`, so you must switch quick. This only works in the penalty box.
-This is useful for making yourself bigger. It might be hard in the beginning but by experience it will be easier.
-
-## Gameplay during intermissions
-
-During warm up, half-times, cool down and other breaks, you can create your own ball for practicing.
-
-Press `Q` every time you want your ball to appear in front of you. 
-
-Press `E` anytime you want to replay your shot.
-
-When the intermission is over, all player balls are removed.
 
 # Question or suggestions?
 
