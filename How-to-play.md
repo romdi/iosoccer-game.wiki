@@ -32,15 +32,18 @@ You can curve the ball when shooting or heading by holding one or two additional
 
 ## Special Moves
 
+#### Slide tackling
+Slide tackles can be performed by holding `CTRL` and one of the shot buttons. If you hit a player instead of the ball, a foul will be given, resulting in a yellow card for you.
+
 #### Volleys
 To do a volley shot, press release `RMB` charge when the ball is at hip height. Volleys will give you extra curve.
 
 #### Diving headers
 Diving headers can be performed by holding `ALT` and charge power with `RMB` when the ball is at head height.
 
+#### Bicycle kick
 
-#### Slide tackling
-Slide tackles can be performed by holding `CTRL` and one of the shot buttons. If you hit a player instead of the ball, a foul will be given, resulting in a yellow card for you.
+Bicycle kick can be performed by holding `ALT` and look at least 90 degree the other way during that you charge up with `RMB` when the ball is close to model.
 
 ## Goalkeeping
 
