@@ -5,10 +5,9 @@ Select `Tools` and look for `Source SDK Base 2007` in the list. Right-click and 
 2. Run `Source SDK Base 2007` once.  
 Let it load until you see the main menu, then click `Quit`. Some people need to do this to be able to run IOSoccer, so just run it to be on the safe side.
 
-3. Download the game file package:
-  * http://dl.dropbox.com/u/14644518/iosoccer.7z
-
-3. Extract (Using 7-Zip or WinRAR) `iosoccer.7z` into your `sourcemods` folder (e.g. `C:\Program Files\Steam\steamapps\sourcemods\`).  
-To make sure you extracted it into the right folder, check if the path to your `maps` folder looks similar to this:   `C:\Program Files\Steam\steamapps\sourcemods\iosoccer\maps`.
+3. Download the game installer.
+  * https://dl.dropboxusercontent.com/u/14644518/IOSoccer_Setup.exe
 
 4. Restart Steam. The mod should now show up in your game list.
+
+To make sure that IOSoccer is in the folder check if the path to your `maps` folder looks similar to this:   `C:\Program Files\Steam\steamapps\sourcemods\iosoccer\maps`.
