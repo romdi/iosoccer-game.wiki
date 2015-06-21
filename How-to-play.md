@@ -3,7 +3,9 @@ After joining a server press `TAB` to open the match menu.
 Select any position available and you are ready to play.
 You can take a bot keeper's position by clicking on his name in the team menu.
 
-## Moving
+## Basics
+
+#### Moving
 Run with the `WASD` keys.
 Walk by holding `ALT` while running.
 You can sprint by holding `SHIFT` while running.
@@ -11,26 +13,30 @@ Press `SPACE` to jump and `CTRL` to slide tackle.
 Your stamina bar can be seen on the bottom left of the screen. Sprinting use up stamina.
 Stamina will automatically recover when running, walking or standing still.
 
-## Dribbling
+#### Dribbling
 Use LMB to dribble with the ball. Make sure you don't go look up too high, otherwise you can not control the ball.
 
-## Shooting
+#### Shooting
 Hold `RMB` to charge up the shotpower. When you release it, it will perform a shot. Your model has to be close to the ball. Otherwise it will not work.
 
-## Headers
+#### Headers
 
 When the ball is near your player's head and you hold one of the shot buttons, the player will perform a header. You can use `LMB` for a minimum power header or hold and charge up with `RMB` to increase the header strength.
 
-## Ball Curving
+#### Ball Curving
 
 You can curve the ball when shooting or heading by holding one or two additional keys. Holding `A` curves the ball to the right, `D` to the left. You can reverse this by going to IOS Settings > Gameplay > tick in `Invert the ball curl direction`.
 
 ## Special Moves
 
+#### Volleys
 To do a volley shot, press release `RMB` charge when the ball is at hip height. Volleys will give you extra curve.
 
+#### Diving headers
 Diving headers can be performed by holding `RMB`  and `ALT` when the ball is at head height.
 
+
+#### Slide tackling
 Slide tackles can be performed by holding `CTRL` and one of the shot buttons. If you hit a player instead of the ball, a foul will be given, resulting in a yellow card for you.
 
 ## Goalkeeping
