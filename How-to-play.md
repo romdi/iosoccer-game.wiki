@@ -35,18 +35,7 @@ Slide tackles can be performed by holding `CTRL` and one of the shot buttons. If
 
 ## Goalkeeping
 
-Outside his penalty box, a goal keeper has the same moves as a field player.
-
-Inside the box, keepers can dive left, right, forward by holding the respectively keys and pressing `SPACE`.
-
-By holding a shot button at the same time, the keeper will try to catch an approaching ball. The ball can only be caught if it's under a certain speed threshold. Balls which are too fast, but can still be reached by the keeper, will be deflected in the direction the keeper is looking, at a slightly reduced speed. 
-
-You can dive forward to grab the earlier than the opponent's player by using `W` + `CTRL`.
-Also you can dive backwards by using `S` + `CTRL`. When diving backwards on a lob ball, the keeper will try to punch it over the cross bar instead.
-
-If the ball comes directly to you at chest height, just hold a shot button to catch or deflect it.
-
-To pick up balls from the ground, hold a shot button while looking down. A high ball speed might prevent you from picking it up.
+*soon*
 
 ## Gameplay during intermissions
 
