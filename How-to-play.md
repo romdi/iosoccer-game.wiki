@@ -43,7 +43,11 @@ Diving headers can be performed by holding `ALT` and charge power with `RMB` whe
 
 #### Bicycle kick
 
-Bicycle kick can be performed by holding `ALT` and look at least 90 degree the other way during that you charge up with `RMB` when the ball is close to model.
+Bicycle kick can be performed by holding `ALT` and look around 180 degree the other way during that you charge up with `RMB` when the ball is close to model.
+
+#### Fake shot
+
+Use the fake shot by charging with `RMB` and holding `ALT` before you release the charge shot.
 
 ## Goalkeeping
 
