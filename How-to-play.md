@@ -36,7 +36,7 @@ You can curve the ball when shooting or heading by holding one or two additional
 To do a volley shot, press release `RMB` charge when the ball is at hip height. Volleys will give you extra curve.
 
 #### Diving headers
-Diving headers can be performed by holding `RMB`  and `ALT` when the ball is at head height.
+Diving headers can be performed by holding `ALT` and charge power with `RMB` when the ball is at head height.
 
 
 #### Slide tackling
