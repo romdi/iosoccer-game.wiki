@@ -84,6 +84,12 @@ Make sure the ball is behind you and hold `ALT` and look around 180 degree behin
 #### Fake shot
 Use the fake shot by charging with `RMB` and holding `ALT` before you release the charge shot.
 
+#### Lift up
+For lifting up the ball you have to keep the ball in front of your model and use `LMB` and holding `ALT`. If you look down during this process you lift the ball up and by looking up you can make a lob attempt.
+
+#### Rainbow flick
+In order to do the rainbow you need to put the ball behind your back, use `LMB` and hold `ALT`.
+
 #### Side dribbling
 Stay in front of the ball, hold `ALT` and use `A or D` depending what side you want to dribble.
 
@@ -92,12 +98,6 @@ Keep the ball on the side of your model, hold `ALT` and use `S`.
 
 #### Bicycle kick
 Bicycle kick can be performed by holding `ALT` and look around 180 degree behind during that you charge up with `RMB` when the ball is close to model.
-
-#### Lift up
-For lifting up the ball you have to keep the ball in front of your model and use `LMB` and holding `ALT`. If you look down during this process you lift the ball up and by looking up you can make a lob attempt.
-
-#### Rainbow flick
-In order to do the rainbow you need to put the ball behind your back, use `LMB` and hold `ALT`.
 
 # Question or suggestions?
 
