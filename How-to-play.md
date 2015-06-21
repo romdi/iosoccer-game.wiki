@@ -51,11 +51,11 @@ You control your rebound with the free camera angle. First you dive and during y
 It might very difficult in begin because you have to do it in a quick fashion but that will be easier by experience.
 
 #### Dynamic diving speed
-If you move a direction for at least 0.5 seconds and decide to dive at the same direction you were moving, your divespeed will increase.
-The opposite is that when you move for example left for at least 0.5 seconds and suddenly dive right, your divespeed will be lowered.
-If you stand still, then the default divespeed will count.
+If you move a direction for at least 0.5 seconds and decide to dive at the same direction you were moving, your dicing speed will increase.
+The opposite is that when you move for example left for at least 0.5 seconds and suddenly dive right, your diving speed will be lowered.
+If you stand still, then the default diving speed will count.
 
-#### 1on1 system
+#### 1 on 1 system
 Holding `ALT` gives you an addition standing reach but reduces your speed to walking.
 You can not dive or jump while holding `ALT`, so you must switch quick. This only works in the penalty box.
 This is useful for making yourself bigger. It might be hard in the beginning but by experience it will be easier.
