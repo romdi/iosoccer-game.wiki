@@ -67,6 +67,10 @@ Holding `ALT` gives you an addition standing reach but reduces your speed to wal
 You can not dive or jump while holding `ALT`, so you must switch quick. This only works in the penalty box.
 This is useful for making yourself bigger. It might be hard in the beginning but by experience it will be easier.
 
+#### Opposition half camera
+When your team has the ball on the opponents half you can hold `R` to have a better view on the opponent half. The camera will automatically stop once the ball is back to your own half. 
+Make sure you don't hold any `WASD` button while watching the camera!
+
 ## Special Moves
 
 #### Slide tackling
