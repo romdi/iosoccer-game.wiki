@@ -70,6 +70,6 @@ Press `E` anytime you want to replay your shot.
 
 When the intermission is over, all player balls are removed.
 
-# Questions or Suggestions?
+# Question or suggestions?
 
 Feel free to post a ticket on https://github.com/romdi/IOS/issues
