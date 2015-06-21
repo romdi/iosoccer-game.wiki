@@ -35,7 +35,9 @@ Slide tackles can be performed by holding `CTRL` and one of the shot buttons. If
 
 ## Goalkeeping
 
-*soon*
+You have 3 sort of diving. First is the side dive where you have to use `LMB` + `A or D` + `SPACE`.
+In order to get quicker to the ball to pick up you can use front dive by using `LMB` + `W` + `SPACE`.
+As last there is a back dive to prevent a lob shot, use `LMB` + `S` + `SPACE`.
 
 ## Gameplay during intermissions
 
