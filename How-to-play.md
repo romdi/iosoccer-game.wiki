@@ -69,3 +69,7 @@ Press `Q` every time you want your ball to appear in front of you.
 Press `E` anytime you want to replay your shot.
 
 When the intermission is over, all player balls are removed.
+
+# Questions or Suggestions?
+
+Feel free to post a ticket on https://github.com/romdi/IOS/issues
