@@ -10,4 +10,4 @@ Let it load until you see the main menu, then click `Quit`. Some people need to 
 
 4. Restart Steam. The mod should now show up in your game list.
 
-To make sure that IOSoccer is in the folder check if the path to your `maps` folder looks similar to this:   `X:\Program Files\Steam\steamapps\sourcemods\iosoccer\maps`.
+To make sure that IOSoccer is in the folder check if the path to your `iosoccer` folder looks similar to this:   `X:\Program Files\Steam\steamapps\sourcemods\iosoccer`.
