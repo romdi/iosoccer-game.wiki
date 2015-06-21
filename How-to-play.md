@@ -49,6 +49,10 @@ Bicycle kick can be performed by holding `ALT` and look around 180 degree the ot
 
 Use the fake shot by charging with `RMB` and holding `ALT` before you release the charge shot.
 
+#### Lifting ball
+
+Lift the ball with `LMB` and holding `ALT`. You can also do a lob attempt with this trick by looking up during the action.
+
 ## Goalkeeping
 
 #### Diving
