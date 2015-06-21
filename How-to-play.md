@@ -39,6 +39,14 @@ You have 3 sort of diving. First is the side dive where you have to use `LMB` + 
 In order to get quicker to the ball to pick up you can use front dive by using `LMB` + `W` + `SPACE`.
 As last there is a back dive to prevent a lob shot, use `LMB` + `S` + `SPACE`.
 
+The order for diving is `LMB` > `DIRECTION` > `SPACE`.
+
+If you want to jump sideways, forward and backward without diving you need to swap the orders of using it.
+Sideways jump will be `A or D` + `SPACE` + `LMB`. Forward jump is `W` + `SPACE` + `LMB`. Backward jump is `S`
+ + `SPACE` + `LMB.`
+
+The order for jumping as a keeper is `DIRECTION` > `SPACE` > `LMB`/
+
 ## Gameplay during intermissions
 
 During warm up, half-times, cool down and other breaks, you can create your own ball for practicing.
