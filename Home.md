@@ -2,7 +2,7 @@
 
 [[How to play]]
 
-[[Use of servers]]
+[[Use of RCON]]
 
 [[Troubleshooting]]
 
