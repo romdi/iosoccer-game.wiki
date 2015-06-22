@@ -2,6 +2,7 @@
 
 [[How to play]]
 
+[[Use of servers]]
+
 [[Troubleshooting]]
 
-[[Servers]]
