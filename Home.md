@@ -2,7 +2,7 @@
 
 [[How to play]]
 
-[[Use of RCON]]
+[[Use of Admin]]
 
 [[Troubleshooting]]
 
