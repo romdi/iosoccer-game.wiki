@@ -44,7 +44,7 @@ Sideways jump will be `A or D` + `SPACE` + `LMB`. Forward jump is `W` + `SPACE` 
 The order for jumping as a keeper is `DIRECTION` > `SPACE` > `LMB`.
 
 #### Rebounding
-You control your rebound with the free camera angle. First you dive and during your dive you move the camera where you want the ball to go in case it punches. The model movement has 0 effect on rebounds.
+You control your rebound with the free camera angle. First you dive and during your dive you move the camera where you want the ball to go in case it punches. The model movement direction affects rebounds.
 It might very difficult in begin because you have to do it in a quick fashion but that will be easier by experience.
 
 #### Dynamic diving speed
