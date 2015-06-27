@@ -1,4 +1,4 @@
-# Use of Admin
+# Use of admin
 
 ## Activate
 First you have to active admin by typing `rcon_password [RCON]` in console.<br> So for example if the RCON password is 'romdi' you fill in `rcon_password romdi`.<br> After activation you **ALWAYS** have to start with `rcon` before making a command.
