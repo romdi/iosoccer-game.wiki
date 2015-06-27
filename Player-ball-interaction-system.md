@@ -1,4 +1,4 @@
-# Player selection mechanism
+# Eligible shot taking player selection mechanism
 
 # Shot options by ball height
 
