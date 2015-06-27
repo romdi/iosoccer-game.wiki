@@ -1,3 +1,5 @@
+# Player selection mechanism
+
 # Shot options by ball height
 
 ## Head
