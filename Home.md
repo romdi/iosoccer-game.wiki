@@ -14,6 +14,8 @@
 
 [[Foul system]]
 
+[[Advantage system]]
+
 [[Offside system]]
 
 [[Goal keeping system]]
