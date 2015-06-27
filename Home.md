@@ -1,11 +1,19 @@
+# General information
+
 [[How to install]]
 
 [[How to play]]
 
-[[Foul system]]
-
-[[Use of Admin]]
+[[Use of admin]]
 
 [[Troubleshooting]]
 
 [[FAQ]]
+
+# In-depth information
+
+[[Foul system]]
+
+[[Offside system]]
+
+[[Goal keeping system]]
