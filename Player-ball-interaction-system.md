@@ -7,7 +7,7 @@
 * Normal header
 * Charged header
 * Diving header
-* bicycle shot
+* Bicycle shot
 
 ## Hip
 
