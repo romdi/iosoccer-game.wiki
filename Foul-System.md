@@ -29,5 +29,5 @@ It is punished by a red card, a yellow card or a no card depending on the severi
 ### Consequences:
 * No card: No consequences
 * First yellow card: No consequences
-* Second yellow card: You are benched for a short time
-* Red card: You are benched for a longer time
+* Second yellow card: You are benched for a period of time
+* Red card: You are benched for a period of time
