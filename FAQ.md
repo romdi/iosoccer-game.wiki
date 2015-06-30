@@ -5,4 +5,5 @@
 - I can't sprint.  
   => Type "bind shift +speed" into the console.
 - I see black kits all over the place.
+
   => Launch the game in DirectX 9.
