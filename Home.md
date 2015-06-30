@@ -8,8 +8,6 @@
 
 [[Troubleshooting]]
 
-[[FAQ]]
-
 # In-depth information
 
 [[Player/ball interaction system]]
