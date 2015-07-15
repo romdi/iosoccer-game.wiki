@@ -75,6 +75,9 @@ Diving headers can be performed by holding `ALT` and charge power with `RMB` whe
 #### Back heel pass
 Make sure the ball is behind you and hold `ALT` and look around 180 degree behind and use `LMB`.
 
+#### Finesse shot
+Hold `ALT` + `W` + `A or D` to perform a finesse shot. The buttons `A` or `D` depending on the direction you want the ball to curl.
+
 #### Fake shot
 Use the fake shot by charging with `RMB` and holding `ALT` before you release the charge shot.
 
