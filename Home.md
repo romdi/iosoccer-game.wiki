@@ -21,3 +21,9 @@
 [[Goal keeping system]]
 
 [[Injury time system]]
+
+# Developer information
+
+[[Game architecture]]
+
+[[Replay system]]
