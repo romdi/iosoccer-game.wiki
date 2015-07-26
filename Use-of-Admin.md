@@ -8,7 +8,7 @@ Currently there are only 2 maps. ios_8v8_iran_v1 and ios_stanga_v3.
 By doing `changelevel [mapname]` the map will be loaded.
 
 ## Config
-We have 3 sort of configs: match.cfg, street.cfg and training.cfg.<br> To activate them simply do `exec [cfg]`.
+We have 2 sort of configs: match.cfg and indoor.cfg.<br> To activate them simply do `exec [cfg]`.
 
 ## Kits
 Use `mp_teamkits` to check what list is available in the server.
