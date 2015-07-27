@@ -66,10 +66,10 @@ Make sure you don't hold any `WASD` button while watching the camera!
 #### Slide tackling
 Slide tackles can be performed by holding `CTRL` and one of the shot buttons. If you hit a player instead of the ball, a foul will be given, resulting in a yellow card for you.
 
-#### Volleys
+#### Volley
 To do a volley shot, press release `RMB` charge when the ball is at hip height. Volleys will give you extra curve.
 
-#### Diving headers
+#### Diving header
 Diving headers can be performed by holding `ALT` and charge power with `RMB` when the ball is at head height.
 
 #### Back heel pass
@@ -81,7 +81,7 @@ Hold `ALT` + `W` + `A or D` to perform a finesse shot. The buttons `A` or `D` de
 #### Fake shot
 Use the fake shot by charging with `RMB` and holding `ALT` before you release the charge shot.
 
-#### Backspin lob
+#### Chip shot
 For lifting up the ball you have to keep the ball in front of your model and use `LMB` and holding `ALT`. If you look down during this process you lift the ball up and by looking up you can make a lob attempt.
 
 #### Rainbow flick
