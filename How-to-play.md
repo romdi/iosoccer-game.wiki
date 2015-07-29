@@ -81,8 +81,8 @@ Hold `ALT` + `W` + `A or D` to perform a finesse shot. The buttons `A` or `D` de
 #### Fake shot
 Use the fake shot by charging with `RMB` and holding `ALT` before you release the charge shot.
 
-#### Chip shot
-For lifting up the ball you have to keep the ball in front of your model and use `LMB` and holding `ALT`. If you look down during this process you lift the ball up and by looking up you can make a lob attempt.
+#### Lifting up
+For lifting up the ball you have to keep the ball in front of your model and use `LMB` and holding `ALT`.
 
 #### Rainbow flick
 In order to do the rainbow you need to put the ball behind your back, use `LMB` and hold `ALT`.
