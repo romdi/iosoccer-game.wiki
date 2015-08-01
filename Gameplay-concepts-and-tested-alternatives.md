@@ -36,7 +36,7 @@ Tested alternatives:
 
 ## Ball speed
 
-** There are two basic shot types in the game: The `dribble shot` is instant, low strength and optimized for high precision dribbling moves. The player can either hold or repeatedly tap the dribble shot button to perform a dribble shot. The `charged shot` requires the player to hold the charged shot button for a duration proportional to the desired shot strength. The charged shot won't be performed until the player releases the charged shot button.**
+**There are two basic shot types in the game: The `dribble shot` is instant, low strength and optimized for high precision dribbling moves. The player can either hold or repeatedly tap the dribble shot button to perform a dribble shot. The `charged shot` requires the player to hold the charged shot button for a duration proportional to the desired shot strength. The charged shot won't be performed until the player releases the charged shot button.**
 
 Tested alternatives:
 - Make strong shots consume sprint stamina when performed and disable them if not enough stamina is available
