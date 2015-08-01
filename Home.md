@@ -28,4 +28,4 @@
 
 [[Replay system]]
 
-[[Gameplay concepts]]
+[[Gameplay concepts and tested alternatives]]
