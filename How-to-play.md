@@ -84,7 +84,7 @@ Use the fake shot by charging with `RMB` and holding `ALT` before you release th
 #### Chip shot
 For chip shot you have to  run to the ball in front of your model and use `LMB` and holding `ALT`.
 
-### Lifting up
+#### Lifting up
 Stand still and use `LMB` and `ALT` to lift the ball up.
 
 #### Rainbow flick
