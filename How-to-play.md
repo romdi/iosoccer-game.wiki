@@ -12,7 +12,7 @@ Here you can pick shirt name, numbers, player skin and ball type.
 
 #### Gameplay
 This decide curl direction when pressing `A` or/and `D`.
-When ticked in `A` will curl left and `D` right. Default is ticked out.
+When ticked in, `A` will curl left and `D` right. Default is ticked out.
 ![](http://i.cubeupload.com/hQbCNj.jpg)
 
 ## Joining a match
