@@ -36,7 +36,8 @@ You can curve the ball when shooting or heading by holding one or two additional
 To dive you need to hold any direction + `SPACE` to dive. With `A` or `D` you dive sideways, `W` forward and `S` backwards.
 
 #### Jumping
-For jumping you have to press `ALT`
+For jumping you have to press `ALT` in order to jump. The way of doing so is to move any direction + `ALT`.
+It's the best for catching crosses or long balls.
 
 #### Rebounding
 You control your rebound with the free camera angle. First you dive and during your dive you move the camera where you want the ball to go in case it punches. The model movement direction affects rebounds.
@@ -51,9 +52,6 @@ If you stand still, then the default diving speed will count.
 Holding `CTRL` gives you an addition standing reach but reduces your speed to walking.
 You can not dive or jump while holding `CTRL`, so you must switch quick. This only works in the penalty box.
 This is useful for making yourself bigger. It might be hard in the beginning but by experience it will be easier.
-
-
-This only applies in your own penalty box. Once you step outside the box `CTRL` key will be slide tackle like an outfield player.
 
 #### Opposition half camera
 When your team has the ball on the opponents half you can hold `R` to have a better view on the opponent half. The camera will automatically stop once the ball is back to your own half. 
