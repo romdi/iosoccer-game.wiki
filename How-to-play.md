@@ -2,7 +2,7 @@
 
 #### Network settings
 
-Recommend network setting.
+Recommend network settings.
 
 ![](http://i.cubeupload.com/6z93T8.jpg)
 
@@ -25,7 +25,11 @@ Controlling the sound and volume. You can disable crowd and/or background sound 
 ![](http://i.cubeupload.com/7SpOo2.jpg)
 
 ## Joining a match
+
 After joining a server press `TAB` to open the match menu.
+
+![](http://i.cubeupload.com/Ictb2E.jpg)
+
 Select any position available and you are ready to play.
 You can take a bot keeper's position by clicking on his name in the team menu.
 
