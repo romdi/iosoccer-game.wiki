@@ -26,7 +26,7 @@ Controlling the sound and volume. You can disable crowd and/or background sound 
 
 ## Joining a match
 
-After joining a server press `TAB` to open the match menu.
+After joining a server, press `TAB` to open the match menu.
 
 ![](http://i.cubeupload.com/Ictb2E.jpg)
 
