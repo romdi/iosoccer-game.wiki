@@ -37,7 +37,7 @@ To dive you need to hold any direction + `SPACE` to dive. With `A` or `D` you di
 
 #### Jumping
 For jumping you have to press `ALT` in order to jump. The way of doing so is to move any direction + `ALT`.
-It's the best for catching crosses or long balls.
+With jumping you are able to catch crosses or long balls.
 
 #### Rebounding
 You control your rebound with the free camera angle. First you dive and during your dive you move the camera where you want the ball to go in case it punches. The model movement direction affects rebounds.
