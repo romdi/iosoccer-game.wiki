@@ -33,15 +33,10 @@ You can curve the ball when shooting or heading by holding one or two additional
 ## Goalkeeping
 
 #### Diving
-You have 3 sort of diving. First is the side dive where you have to use `LMB` + `A or D` + `SPACE`.
-In order to get quicker to the ball to pick up you can use front dive by using `LMB` + `W` + `SPACE`.
-As last there is a back dive to prevent a lob shot, use `LMB` + `S` + `SPACE`.
-The order for diving is `LMB` > `DIRECTION` > `SPACE`.
+
 
 #### Jumping
-If you want to jump sideways, forward and backward without diving you need to swap the orders of using it.
-Sideways jump will be `A or D` + `SPACE` + `LMB`. Forward jump is `W` + `SPACE` + `LMB`. Backward jump is `S` + `SPACE` + `LMB`.
-The order for jumping as a keeper is `DIRECTION` > `SPACE` > `LMB`.
+
 
 #### Rebounding
 You control your rebound with the free camera angle. First you dive and during your dive you move the camera where you want the ball to go in case it punches. The model movement direction affects rebounds.
@@ -53,8 +48,8 @@ The opposite is that when you move for example left for at least 0.25 seconds an
 If you stand still, then the default diving speed will count.
 
 #### 1 on 1 system
-Holding `ALT` gives you an addition standing reach but reduces your speed to walking.
-You can not dive or jump while holding `ALT`, so you must switch quick. This only works in the penalty box.
+Holding `CTRL` gives you an addition standing reach but reduces your speed to walking.
+You can not dive or jump while holding `CTRL`, so you must switch quick. This only works in the penalty box.
 This is useful for making yourself bigger. It might be hard in the beginning but by experience it will be easier.
 
 #### Opposition half camera
