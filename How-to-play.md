@@ -5,6 +5,16 @@
 Recommend network setting for IOSoccer.
 ![](http://i.cubeupload.com/6z93T8.jpg)
 
+#### Appearances
+
+Here you can pick shirt name, numbers, player skin and ball type.
+![](http://i.cubeupload.com/67Temz.jpg)
+
+#### Gameplay
+This decide curl direction when pressing `A` or/and `D`. 
+When ticked in `A` will curl left and `D` right. Default is ticked out.
+![](http://i.cubeupload.com/hQbCNj.jpg)
+
 ## Joining a match
 After joining a server press `TAB` to open the match menu.
 Select any position available and you are ready to play.
