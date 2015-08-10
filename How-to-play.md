@@ -1,3 +1,8 @@
+## Settings
+
+#### Network settings
+![](http://i.cubeupload.com/6z93T8.jpg)
+
 ## Joining a match
 After joining a server press `TAB` to open the match menu.
 Select any position available and you are ready to play.
