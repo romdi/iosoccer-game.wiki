@@ -1,6 +1,8 @@
 ## Settings
 
 #### Network settings
+
+Recommend network setting for IOSoccer.
 ![](http://i.cubeupload.com/6z93T8.jpg)
 
 ## Joining a match
