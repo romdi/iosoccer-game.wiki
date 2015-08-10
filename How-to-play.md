@@ -2,7 +2,7 @@
 
 #### Network settings
 
-Recommend network setting for IOSoccer.
+Recommend network setting.
 
 ![](http://i.cubeupload.com/6z93T8.jpg)
 
