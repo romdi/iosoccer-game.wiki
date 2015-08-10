@@ -11,7 +11,7 @@ Here you can pick shirt name, numbers, player skin and ball type.
 ![](http://i.cubeupload.com/67Temz.jpg)
 
 #### Gameplay
-This decide curl direction when pressing `A` or/and `D`. 
+This decide curl direction when pressing `A` or/and `D`.
 When ticked in `A` will curl left and `D` right. Default is ticked out.
 ![](http://i.cubeupload.com/hQbCNj.jpg)
 
