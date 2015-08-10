@@ -1,6 +1,6 @@
 ## Settings
 
-#### Network settings
+#### Network
 
 Recommend network settings.
 
