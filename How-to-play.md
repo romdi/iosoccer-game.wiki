@@ -47,7 +47,7 @@ Stamina will automatically recover when running, walking or standing still.
 Use LMB to dribble with the ball. Make sure you don't go look up too high, otherwise you can not control the ball.
 
 #### Passing
-You can pass by using either `LMB` or `RMB`. `RMB` is more suited for crosses and long passes while `LMB` fits more for short passes.
+You can pass by using either `LMB` or `RMB`. `RMB` is more suited for crosses and long passes while `LMB` fits more for short passes. However you can easily do short passes with `RMB`.
 
 #### Shooting
 Hold `RMB` to charge up the shotpower. When you release it, it will perform a shot. Your model has to be close to the ball. Otherwise it will not work.
