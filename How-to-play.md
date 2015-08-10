@@ -33,7 +33,7 @@ You can curve the ball when shooting or heading by holding one or two additional
 ## Goalkeeping
 
 #### Diving
-
+Hold any direction + `SPACE` to dive. With `A` or `D` you dive sideways, `W` forward and `S` backwards.
 
 #### Jumping
 
