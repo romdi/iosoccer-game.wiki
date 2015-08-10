@@ -2,7 +2,7 @@
 
 #### Network
 
-Recommend network settings.
+Recommended network settings.
 
 ![](http://i.cubeupload.com/6z93T8.jpg)
 
