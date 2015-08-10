@@ -51,6 +51,8 @@ If you stand still, then the default diving speed will count.
 Holding `CTRL` gives you an addition standing reach but reduces your speed to walking.
 You can not dive or jump while holding `CTRL`, so you must switch quick. This only works in the penalty box.
 This is useful for making yourself bigger. It might be hard in the beginning but by experience it will be easier.
+
+
 This only applies in your own penalty box. Once you step outside the box `CTRL` key will be slide tackle like an outfield player.
 
 #### Opposition half camera
