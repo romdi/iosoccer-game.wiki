@@ -29,3 +29,5 @@
 [[Replay system]]
 
 [[Gameplay concepts and tested alternatives]]
+
+[[Gameplay test suite]]
