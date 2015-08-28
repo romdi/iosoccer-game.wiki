@@ -27,10 +27,11 @@ You can curve the ball when shooting or heading by holding one or two additional
 
 #### Slide tackling
 Slide tackles can be performed by holding `CTRL` and one of the shot buttons. If you hit a player instead of the ball, a foul will be given, resulting in a yellow card for you.
-## Goalkeeping
 
 #### Volley shot
 To do a volley shot, press release `RMB` charge when the ball is at hip height. Volleys will give you extra curve.
+
+## Goalkeeping
 
 #### Diving
 To dive you need to hold any direction + `SPACE` to dive. With `A` or `D` you dive sideways, `W` forward and `S` backwards.
