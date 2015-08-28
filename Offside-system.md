@@ -1,3 +1,5 @@
+# Foul system
+
 You are offside when the attacking player is closer to the goal line than the last two opponent players (including the goalkeeper) and the ball.
 
 Not offside position when :
