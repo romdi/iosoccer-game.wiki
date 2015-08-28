@@ -1,4 +1,4 @@
-# Basics
+## Basics
 
 #### Moving
 Run with the `WASD` keys.
