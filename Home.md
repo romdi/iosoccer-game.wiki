@@ -4,7 +4,7 @@
 
 [[How to play]]
 
-[[Basic controls]
+[[Basic controls]]
 
 [[Use of admin]]
 
