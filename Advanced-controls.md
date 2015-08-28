@@ -1,8 +1,5 @@
 ## Advanced controls
 
-#### Volley shot
-To do a volley shot, press release `RMB` charge when the ball is at hip height. Volleys will give you extra curve.
-
 #### Diving header
 Diving headers can be performed by holding `ALT` and charge power with `RMB` when the ball is at head height.
 
