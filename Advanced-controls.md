@@ -1,5 +1,7 @@
 ## Advanced controls
 
+###### **I STRONGLY RECOMMEND THAT YOU ONLY START TO LEARN THESE AFTER YOU LEARNED THE BASICS**
+
 #### Diving header
 Diving headers can be performed by holding `ALT` and charge power with `RMB` when the ball is at head height.
 
