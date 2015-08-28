@@ -4,6 +4,8 @@
 
 [[How to play]]
 
+[[Basic controls]
+
 [[Use of admin]]
 
 [[Troubleshooting]]
