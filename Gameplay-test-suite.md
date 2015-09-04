@@ -15,4 +15,4 @@ The scenarios are especially useful for non-trivial features that can't be broke
 
 ## Final whistle timing
 
-- Once time expires the game will only call half or full time whistle when the ball is out of penalty box.
+- Once stoppage time expires, the game will only be stopped once ball is outside of penalty box.
