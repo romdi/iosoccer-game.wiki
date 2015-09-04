@@ -4,6 +4,14 @@ The scenarios are especially useful for non-trivial features that can't be broke
 
 ## Passive Offside
 
+
+
 ## Advantage play
 
+- Once foul it ignores advantage for 1 second.
+- The advantage play excl penalties will take max 4 seconds. 
+- The advantage play when fouled in opponent penalty box will take max 2 seconds.
+
 ## Final whistle timing
+
+- Once time expires the game will only call half or full time whistle when the ball is out of penalty box.
