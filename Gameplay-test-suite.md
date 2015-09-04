@@ -11,7 +11,7 @@ The scenarios are especially useful for non-trivial features that can't be broke
 - Once foul it ignores advantage for 1 second.
 - The advantage play excl penalties will take max 4 seconds. 
 - The advantage play when fouled in opponent penalty box will take max 2 seconds.
-- Players get instantly a yellow or red card.
+- Player get instantly a yellow or red card.
 
 ## Final whistle timing
 
