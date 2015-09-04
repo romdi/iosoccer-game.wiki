@@ -4,6 +4,7 @@ The scenarios are especially useful for non-trivial features that can't be broke
 
 ## Passive Offside
 
+- If an offside player is 25 units or less from the ball. He will be called offside.
 
 
 ## Advantage play
