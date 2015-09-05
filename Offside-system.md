@@ -28,5 +28,5 @@ A player's passive offside turns into active offside if all of the following con
 There is a stricter check for players who try to block an opponent keeper's movement or line of sight in the opponent's penalty box. Offside is called if all the following conditions are true:
 - The player is inside the field of play (as opposed to behind the opponent's goal line)
 - The player's horizontal distance to the opponent's goal center is less than x units
-- The player's horizontal distance to the keeper is less than x units (to avoid offside calls when the keeper not near his goal)
+- The player's horizontal distance to the keeper is less than x units (to avoid offside calls if the keeper not near his goal)
 - The player's horizontal distance to the ball is less than x units
