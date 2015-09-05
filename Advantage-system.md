@@ -1,8 +1,8 @@
-# General rule according to FIFA laws
+## General rules according to FIFA laws
 
 The referee allows play to continue when the team against which an offence has been committed will benefit from such an advantage and penalizes the original offence if the anticipated advantage does not ensue at that time.
 
-# Implementation in IOSoccer
+## Implementation in IOSoccer
 
 Fouls always result in advantage calls. Directly after a foul, the closest player to the ball will often be the sliding offender on the ground. Due to that there is a grace period of one second after fouls, during which no checks are performed. After the grace period, the game monitors ball possession for x seconds to judge whether the fouled team benefits from the advantage call or not.
 
