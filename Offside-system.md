@@ -1,4 +1,4 @@
-## General rules according to FIFA
+## General rules according to FIFA laws
 
 You are offside when the attacking player is closer to the goal line than the last two opponent players (including the goalkeeper) and the ball.
 
