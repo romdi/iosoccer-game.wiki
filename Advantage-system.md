@@ -20,4 +20,4 @@ Advantage ends, resulting in normal gameplay continuation if one of the followin
 
 Consecutive advantages override each other. This means that if the home team fouls the away team and the away team in return fouls the home team during their advantage, their advantage right is revoked and transferred to the home team. In other words, a team loses its advantage right when committing a foul on their own. This can in theory result in the advantage right switching sides multiple times in a row, albeit unlikely to happen frequently in matches.
 
-Advantage checks after fouls which would result in penalty kicks are handled differently. In these situations a penalty kick is always awarded after the advantage duration has expired, unless a goal has been scored by the fouled team.
+Advantage checks after fouls which would result in penalty kicks are handled differently. In these situations a penalty kick is always awarded after the advantage duration has expired, unless a goal has been scored by the fouled team. If another foul occurs during the penalty kick advantage, the penalty kick is awarded instantly even if the foul was committed by the team that has the advantage.
