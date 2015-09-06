@@ -18,7 +18,7 @@
 
 [[Mapping guide]]
 
-# In-depth information
+# In-depth game information
 
 [[Player/ball interaction system]]
 
