@@ -7,5 +7,9 @@ To prevent time wasting, the game clock is stopped when the match is interrupted
 The match should never end before injury time has fully passed. After that, whether the final whistle can be called or not depends on the current match situation. It should be ensured that teams can finish ongoing attacks and at the same time not let teams exploit the game's rule set.
 
 The match will only be ended in one of the following situations:
-- Set piece in the defending team's third (goal kick, free-kick, throw-in)
+
+- Set piece in the defending team's third (goal kick, free-kick, throw-in) and opponent keeper is in their own half
+- Keeper catches or picks up the ball and opponent keeper is in their own half
 - Kick-off after a goal
+
+The condition that the opponent keeper has to be in his own half to let the game end is there to prevent the attacking team from exploiting a predictable system by sending every player including their keeper forward on their last attack.
