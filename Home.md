@@ -1,4 +1,4 @@
-# General information
+# Player information
 
 [[How to install]]
 
@@ -11,6 +11,12 @@
 [[Use of admin]]
 
 [[Troubleshooting]]
+
+# Asset creator information
+
+[[Skinning guide]]
+
+[[Mapping guide]]
 
 # In-depth information
 
