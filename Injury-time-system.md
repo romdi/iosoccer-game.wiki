@@ -12,4 +12,4 @@ The match will only be ended in one of the following situations:
 - Keeper catches or picks up the ball and opponent keeper is in their own half
 - Kick-off after a goal
 
-The condition that the opponent keeper has to be in his own half to let the game end is there to prevent the attacking team from exploiting a predictable system by sending every player including their keeper forward on their last attack.
+The condition that the opponent keeper has to be in their own half to let the game end is there to prevent the attacking team from exploiting a predictable system by sending every player including their keeper forward on their last attack.
