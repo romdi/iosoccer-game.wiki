@@ -6,8 +6,6 @@
 
 [[Basic controls]]
 
-[[Advanced controls]]
-
 [[Use of admin]]
 
 [[Troubleshooting]]
