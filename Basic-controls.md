@@ -44,11 +44,6 @@ With jumping you are able to catch crosses or long balls.
 You control your rebound with the free camera angle. First you dive and during your dive you move the camera where you want the ball to go in case it punches. The model movement direction affects rebounds.
 It might very difficult in begin because you have to do it in a quick fashion but that will be easier by experience.
 
-#### 1 on 1 system
-Holding `CTRL` gives you an addition standing reach but reduces your speed to walking.
-You can not dive or jump while holding `CTRL`, so you must switch quick. This only works in the penalty box.
-This is useful for making yourself bigger. It might be hard in the beginning but by experience it will be easier.
-
 #### Opposition half camera
 When your team has the ball on the opponents half you can hold `R` to have a better view on the opponent half. The camera will automatically stop once the ball is back to your own half. 
 Make sure you don't hold any `WASD` button while watching the camera!
