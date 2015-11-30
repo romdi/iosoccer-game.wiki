@@ -13,4 +13,4 @@ Let it load until you see the main menu, then click `Quit`. Some people need to 
 
 4. Restart Steam. The mod should now show up in your game list.
 
-If something doesn't work check our [[Troubleshooting]] page or ask in the [IOSoccer Steam group](http://steamcommunity.com/groups/IOSoccer).
+If something doesn't work check our [[Troubleshooting]] page or ask in the [IOSoccer chat](https://iosoccer-chat.herokuapp.com/channel/general).
