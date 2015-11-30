@@ -13,7 +13,7 @@ and look for the newest file ending in `.mdmp` (e.g. `hl2_4104_crash_2012_4_17T2
 
 This file contains information about where in the code the crash happened and helps the developer fix the bug you experienced.
 
-Post a download link to the file in the [IOSoccer Steam group](http://steamcommunity.com/groups/IOSoccer).
+Post a download link to the file in the [IOSoccer chat](https://iosoccer-chat.herokuapp.com/channel/general).
 
 ### I have no console in game
 
