@@ -13,6 +13,8 @@ Download the configuration files at https://dl.dropboxusercontent.com/u/14644518
 
 name.bmfc: For the name on the back
 
+Allowed characters for the name are Basic Latin, Latin-1 Supplement and Latin Extended-A (see [here](https://en.wikipedia.org/wiki/Latin_script_in_Unicode))
+
 number_back.bmfc: For the number on the back
 
 number_front.bmfc: For the number on the shorts and shirt front
