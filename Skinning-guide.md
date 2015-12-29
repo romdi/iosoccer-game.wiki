@@ -10,6 +10,9 @@ Download version 1.13 of AngelCode's Bitmap Font Generator at http://www.angelco
 
 ### Configuration
 Download the configuration files at https://dl.dropboxusercontent.com/u/14644518/font-settings.zip.
+
 name.bmfc: For the name on the back
+
 number_back.bmfc: For the number on the back
+
 number_front.bmfc: For the number on the shorts and shirt front
