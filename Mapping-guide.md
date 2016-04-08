@@ -29,6 +29,11 @@ Dimensions: **5200 units long, 3350 units wide**
 
 Template: **[iosl_template.vmf](https://drive.google.com/file/d/0B7WcU1X8aDdlSjJhU2VLUVhCWm8/view?usp=sharing)**
 
+## Hammer .fgd file
+
+[iosoccer.fgd](https://drive.google.com/file/d/0B7WcU1X8aDdlX3lONzBuRXZQb3M/view?usp=sharing)
+
 ## General Notes
 
-All stadiums can optionally have toggleable walls to turn in to indoor-like fields.
+* Use SDK 2013's Hammer as it has more features
+* All stadiums can optionally have toggleable walls to turn them into indoor-like fields
