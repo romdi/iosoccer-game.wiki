@@ -35,6 +35,6 @@ Template: **[iosl_template.vmf](https://drive.google.com/file/d/0B7WcU1X8aDdlSjJ
 
 ## General Notes
 
-* If you wish to use a different size. We recommend that the length / width scale should be around 1.56
+* If you wish to use a different size. We recommend that the length / width scale should be around 1.55
 * Use SDK 2013's Hammer as it has more features
 * All stadiums can optionally have toggleable walls to turn them into indoor-like fields
