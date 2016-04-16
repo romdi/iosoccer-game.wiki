@@ -1,6 +1,6 @@
 ## Texture
 
-Kit Photoshop template (works with GIMP): https://drive.google.com/file/d/0B7WcU1X8aDdlWnh4SEJtZ3JiLUk/view?usp=sharing
+Kit Photoshop template (works with GIMP): https://drive.google.com/file/d/0B7WcU1X8aDdlS0Vscl8wVE5DYWs/view?usp=sharing
 
 ## Font
 
@@ -11,7 +11,7 @@ You can create a font atlas texture to use a custom typeface on your kit.
 Download version 1.13 of AngelCode's Bitmap Font Generator at http://www.angelcode.com/products/bmfont/.
 
 ### Configuration
-Download the configuration files at https://dl.dropboxusercontent.com/u/14644518/font-settings.zip.
+Download the configuration files at https://drive.google.com/file/d/0B7WcU1X8aDdlU1Z6WFZ3ZkFROEE/view?usp=sharing.
 
 name.bmfc: For the name on the back
 
