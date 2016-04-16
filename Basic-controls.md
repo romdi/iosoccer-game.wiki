@@ -23,7 +23,7 @@ When the ball is near your player's head and you hold one of the shot buttons, t
 
 #### Ball Curving
 
-You can curve the ball when shooting or heading by holding one or two additional keys. Holding `A` curves the ball to the right, `D` to the left. You can reverse this by going to IOS Settings > Gameplay > tick in `Invert the ball curl direction`.
+You can curve the ball when shooting or heading by holding one or two additional keys. Holding `A` curves the ball to the left, `D` to the right. You can reverse this by going to IOS Settings > Gameplay > tick in `Invert the ball curl direction`.
 
 #### Slide tackling
 Slide tackles can be performed by holding `CTRL` and one of the shot buttons. If you hit a player instead of the ball, a foul will be given, resulting in a yellow card for you.
