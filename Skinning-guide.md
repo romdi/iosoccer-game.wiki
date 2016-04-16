@@ -1,6 +1,6 @@
 ## Texture
 
-Kit Photoshop template (works with GIMP): https://drive.google.com/file/d/0B7WcU1X8aDdlS0Vscl8wVE5DYWs/view?usp=sharing
+Kit Photoshop template (might work with GIMP): https://drive.google.com/file/d/0B7WcU1X8aDdlS0Vscl8wVE5DYWs/view?usp=sharing
 
 ## Font
 
