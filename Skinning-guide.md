@@ -1,5 +1,7 @@
 ## Texture
 
+Kit Photoshop template (works with GIMP): https://drive.google.com/file/d/0B7WcU1X8aDdlWnh4SEJtZ3JiLUk/view?usp=sharing
+
 ## Font
 
 You can create a font atlas texture to use a custom typeface on your kit.
