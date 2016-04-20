@@ -3,7 +3,7 @@ There are 3 official field sizes in IOSoccer. If you want your stadium to be use
 ## Map Sizes
 
 ### Small
-Prefix: **ioss_**
+Prefix: **small_**
 
 Players per side: **3v3, 4v4, 5v5**
 
@@ -12,7 +12,7 @@ Dimensions: **3200 units long, 2050 units wide**
 Template: **[ioss_template.vmf](https://drive.google.com/file/d/0B7WcU1X8aDdlSjJhU2VLUVhCWm8/view?usp=sharing)**
 
 ### Medium
-Prefix: **iosm_**
+Prefix: **medium_**
 
 Players per side: **6v6, 7v7, 8v8**
 
@@ -21,13 +21,27 @@ Dimensions: **4500 units long, 2900 units wide**
 Template: **[iosm_template.vmf](https://drive.google.com/file/d/0B7WcU1X8aDdlbEdWOXYyRHktY1E/view?usp=sharing)**
 
 ### Large
-Prefix: **iosl_**
+Prefix: **large_**
 
 Players per side: **9v9, 10v10, 11v11**
 
 Dimensions: **5200 units long, 3350 units wide**
 
 Template: **[iosl_template.vmf](https://drive.google.com/file/d/0B7WcU1X8aDdlNHBzUWtmNnFNZnM/view?usp=sharing)**
+
+### Training
+Prefix: **training_**
+
+Use this prefix for custom training maps that can be used to practice the game.
+
+Maps can also include mini-games like tennis or anything else that involves the ball.
+
+### Other
+Prefix: **other_**
+
+Use this prefix for custom maps that don't fit in any of the above categories.
+
+Can be for normal custom-sized maps or maps made for fun-modes like surfing.
 
 ## Hammer .fgd file
 
