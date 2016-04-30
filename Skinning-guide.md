@@ -1,8 +1,39 @@
-## Texture
+## Textures
 
 Kit Photoshop template (might work with GIMP): https://drive.google.com/file/d/0B7WcU1X8aDdlS0Vscl8wVE5DYWs/view?usp=sharing
 
-## Font
+Use [VTFEdit](http://nemesis.thewavelength.net/index.php?c=238#p238) to convert your textures to VTF.
+
+### All
+
+![](http://i.imgur.com/xYEgP14.png)
+![](http://i.imgur.com/zRdgOGj.png)
+
+### Kit
+
+**Save as 24 bit .tga (RGB, 3 channels)**
+
+![](http://i.imgur.com/u8kMkYk.png)
+
+### Team Crest
+
+**Save as 32 bit .tga (RGB + Alpha, 4 channels)**
+
+![](http://i.imgur.com/lXMlKHI.png)
+
+### Shoes
+
+**Save as 24 bit .tga (RGB, 3 channels)**
+
+![](http://i.imgur.com/u8kMkYk.png)
+
+### Keeper gloves
+
+**Save as 24 bit .tga (RGB, 3 channels)**
+
+![](http://i.imgur.com/u8kMkYk.png)
+
+## Dynamic Kit Text Fonts
 
 You can create a font atlas texture to use a custom typeface on your kit.
 
