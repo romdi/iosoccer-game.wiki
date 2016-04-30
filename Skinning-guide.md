@@ -25,13 +25,13 @@ Use [VTFEdit](http://nemesis.thewavelength.net/index.php?c=238#p238) to convert 
 
 **Save as 24 bit .tga (RGB, 3 channels)**
 
-![](http://i.imgur.com/u8kMkYk.png)
+![](http://i.imgur.com/Cljq9Gp.png)
 
-### Keeper gloves
+### Keeper Gloves
 
 **Save as 24 bit .tga (RGB, 3 channels)**
 
-![](http://i.imgur.com/u8kMkYk.png)
+![](http://i.imgur.com/Cljq9Gp.png)
 
 ## Dynamic Kit Text Fonts
 
