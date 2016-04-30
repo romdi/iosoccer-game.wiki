@@ -21,7 +21,7 @@ Use [VTFEdit](http://nemesis.thewavelength.net/index.php?c=238#p238) to convert 
 
 ### Team crest
 
-**Source format:** 32 bit .tga (RGB + Alpha, 4 channels)**
+**Source format:** 32 bit .tga (RGB + Alpha, 4 channels)
 
 **Import settings:**
 
