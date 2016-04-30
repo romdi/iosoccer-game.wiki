@@ -6,34 +6,48 @@ Use [VTFEdit](http://nemesis.thewavelength.net/index.php?c=238#p238) to convert 
 
 ### All
 
+**Import settings:**
+
 ![](http://i.imgur.com/xYEgP14.png)
 ![](http://i.imgur.com/zRdgOGj.png)
 
 ### Kit
 
-**Save as 24 bit .tga (RGB, 3 channels)**
+**Source format:** 24 bit .tga (RGB, 3 channels)
+
+**Import settings:**
 
 ![](http://i.imgur.com/u8kMkYk.png)
 
-### Team Crest
+### Team crest
 
-**Save as 32 bit .tga (RGB + Alpha, 4 channels)**
+**Source format:** 32 bit .tga (RGB + Alpha, 4 channels)**
+
+**Import settings:**
 
 ![](http://i.imgur.com/lXMlKHI.png)
 
+**VTF flags:**
+
+![](http://i.imgur.com/nnvstyq.png)
+
 ### Shoes
 
-**Save as 24 bit .tga (RGB, 3 channels)**
+**Source format:** 24 bit .tga (RGB, 3 channels)**
+
+**Import settings:**
 
 ![](http://i.imgur.com/Cljq9Gp.png)
 
-### Keeper Gloves
+### Keeper gloves
 
-**Save as 24 bit .tga (RGB, 3 channels)**
+**Source format:** 24 bit .tga (RGB, 3 channels)
+
+**Import settings:**
 
 ![](http://i.imgur.com/Cljq9Gp.png)
 
-## Dynamic Kit Text Fonts
+## Kit name and number fonts
 
 You can create a font atlas texture to use a custom typeface on your kit.
 
