@@ -32,6 +32,8 @@
 
 # Developer information
 
+[[Compilation tutorial]] 
+
 [[Game architecture]]
 
 [[Replay system]]
