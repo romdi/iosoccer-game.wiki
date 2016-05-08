@@ -9,7 +9,7 @@ Players per side: **3v3, 4v4, 5v5**
 
 Dimensions: **3200 units long, 2050 units wide**
 
-Template: **[ioss_template.vmf](https://drive.google.com/file/d/0B7WcU1X8aDdlSjJhU2VLUVhCWm8/view?usp=sharing)**
+Template: **[small_template.vmf](https://drive.google.com/file/d/0B7WcU1X8aDdlbVpRSUZVUnNmLUU/view?usp=sharing)**
 
 ### Medium
 Prefix: **medium_**
@@ -18,7 +18,7 @@ Players per side: **6v6, 7v7, 8v8**
 
 Dimensions: **4500 units long, 2900 units wide**
 
-Template: **[iosm_template.vmf](https://drive.google.com/file/d/0B7WcU1X8aDdlbEdWOXYyRHktY1E/view?usp=sharing)**
+Template: **[medium_template.vmf](https://drive.google.com/file/d/0B7WcU1X8aDdlVkpDRlBnNnJIWGM/view?usp=sharing)**
 
 ### Large
 Prefix: **large_**
@@ -27,7 +27,7 @@ Players per side: **9v9, 10v10, 11v11**
 
 Dimensions: **5200 units long, 3350 units wide**
 
-Template: **[iosl_template.vmf](https://drive.google.com/file/d/0B7WcU1X8aDdlNHBzUWtmNnFNZnM/view?usp=sharing)**
+Template: **[large_template.vmf](https://drive.google.com/file/d/0B7WcU1X8aDdlQklFT0RaOXpaZXM/view?usp=sharing)**
 
 ### Training
 Prefix: **training_**
