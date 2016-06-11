@@ -17,3 +17,7 @@ During warm up, half-times, cool down and other breaks, you can create your own 
 Press `Q` every time you want your ball to appear in front of you. 
 Press `E` anytime you want to replay your shot.
 When the intermission is over, all player balls are removed.
+
+## Controls
+
+For basic controls I refer you to visit https://github.com/romdi/IOS/wiki/Basic-controls
