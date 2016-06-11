@@ -4,7 +4,7 @@
 
 ## Joining a match
 
-After joining a server, press `TAB` to open the match menu.
+After connecting to a server, press `TAB` to open the match menu.
 
 ![](http://i.cubeupload.com/Ictb2E.jpg)
 
