@@ -6,7 +6,7 @@
 
 [[Basic controls]]
 
-[[Use of admin]]
+[[Use of RCON]]
 
 [[Troubleshooting]]
 
