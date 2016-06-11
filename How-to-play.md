@@ -2,8 +2,6 @@
 
 *SOON*
 
-![](http://i.cubeupload.com/7SpOo2.jpg)
-
 ## Joining a match
 
 After joining a server, press `TAB` to open the match menu.
