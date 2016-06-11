@@ -6,9 +6,9 @@
 
 [[Basic controls]]
 
-[[Use of RCON]]
-
 [[Troubleshooting]]
+
+[[Use of RCON]]
 
 # Asset creator information
 
