@@ -1,7 +1,7 @@
 # Use of RCON
 
 ## Activate
-First you have to active admin by typing `rcon_password [RCON]` in console.<br> So for example if the RCON password is 'romdi' you fill in `rcon_password romdi`.<br> After activation you **ALWAYS** have to start with `rcon` before making a command.
+First you have to activate rcon access by typing `rcon_password [RCON]` in console.<br> So for example if the RCON password is 'romdi' you fill in `rcon_password romdi`.<br> After activation you **ALWAYS** have to start with `rcon` before making a command.
 
 ## Map change
 Currently there are only 2 maps. ios_8v8_iran_exp_v1 and ios_indoor_5v5_v3.
