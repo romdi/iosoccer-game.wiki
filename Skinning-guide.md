@@ -79,10 +79,14 @@ Download and extract the configuration files at https://drive.google.com/file/d/
 **Important:** If the program generates more than one ".tga" file (e.g. "_1.tga"), you have to increase the width and/or height of the exported ".tga": Menu: Options -> Export options
 
 ### Info
-name.bmfc: For the name on the back
+name.bmfc:
+ * For the name on the back
+ * Allowed characters: Basic Latin, Latin-1 Supplement and Latin Extended-A (see [here](https://en.wikipedia.org/wiki/Latin_script_in_Unicode))
 
-Allowed characters for the name are Basic Latin, Latin-1 Supplement and Latin Extended-A (see [here](https://en.wikipedia.org/wiki/Latin_script_in_Unicode))
+number_back.bmfc:
+ * For the number on the back
+ * Allowed characters: 0-9
 
-number_back.bmfc: For the number on the back
-
-number_front.bmfc: For the number on the shorts and shirt front
+number_front.bmfc:
+ * For the number on the shorts and shirt front
+ * Allowed characters: 0-9
