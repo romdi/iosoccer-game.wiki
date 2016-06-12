@@ -69,9 +69,9 @@ Download and extract the configuration files at https://drive.google.com/file/d/
 1. Menu: Options → Save configuration as...:
  * Save your font settings
 1. Menu: Options → Save bitmap font as...:
- * Name font file name: "shirt_back_name_atlas"
- * Back number font file name "shirt_back_number_atlas"
- * Shirt and short front number font file name: "shirt_and_shorts_front_number_atlas"
+ * "shirt_back_name_atlas" for name fonts
+ * "shirt_back_number_atlas" for back number fonts 
+ * "shirt_and_shorts_front_number_atlas" for shirt and short front number fonts
 1. Rename the ".fnt" file extension to ".txt" (e.g. "shirt_back_name_atlas.fnt" → "shirt_back_name_atlas.txt")
 1. Remove the "_0" part of the ".tga" (e.g. "shirt_back_name_atlas_0.tga" → "shirt_back_name_atlas.tga")
 1. Copy the generated ".fnt" and ".tga" files to your team kit folder (next to kitdata.txt)
