@@ -53,11 +53,32 @@ You can create a font atlas texture to use a custom typeface on your kit.
 
 ### Tool
 
-Download version 1.13 of AngelCode's Bitmap Font Generator at http://www.angelcode.com/products/bmfont/.
+Download and install version 1.13 of AngelCode's Bitmap Font Generator at http://www.angelcode.com/products/bmfont/.
 
 ### Configuration
-Download the configuration files at https://drive.google.com/file/d/0B7WcU1X8aDdlU1Z6WFZ3ZkFROEE/view?usp=sharing.
+Download and extract the configuration files at https://drive.google.com/file/d/0B7WcU1X8aDdlU1Z6WFZ3ZkFROEE/view?usp=sharing.
 
+### Workflow
+1. Open Bitmap font generator
+1. Menu: Options → Load configuration -> name.bmfc (or number_back.bmfc or number_front.bmfc):
+ * Automatically sets the legal characters for the name or number
+1. Menu: Options → Font Settings:
+ * Select your font here and play around with the height and outline thickness settings
+1. Menu: Options → Visualize:
+ * Preview the font characters
+1. Menu: Options → Save configuration as...:
+ * Save your font settings
+1. Menu: Options → Save bitmap font as...:
+ * Name font file name: "shirt_back_name_atlas"
+ * Back number font file name "shirt_back_number_atlas"
+ * Shirt and short front number font file name: "shirt_and_shorts_front_number_atlas"
+1. Rename the ".fnt" file extension to ".txt" (e.g. "shirt_back_name_atlas.fnt" → "shirt_back_name_atlas.txt")
+1. Remove the "_0" part of the ".tga" (e.g. "shirt_back_name_atlas_0.tga" → "shirt_back_name_atlas.tga")
+1. Copy the generated ".fnt" and ".tga" files to your team kit folder (next to kitdata.txt)
+
+**Important:** If the program generates more than one ".tga" file (e.g. "_1.tga"), you have to increase the width and/or height of the exported ".tga": Menu: Options -> Export options
+
+### Info
 name.bmfc: For the name on the back
 
 Allowed characters for the name are Basic Latin, Latin-1 Supplement and Latin Extended-A (see [here](https://en.wikipedia.org/wiki/Latin_script_in_Unicode))
