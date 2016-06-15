@@ -1,7 +1,7 @@
 ## How to setup
 
-##### 1. Go to Steam Library > Tools and download `Source SDK Base 2013 Multiplayer`
-##### 2. Go to $SteamDir\steamapps\common\Source SDK Base 2013 Multiplayer\bin and open `hammer.exe`. You better pin that file because you will need it everytime.
+###### 1. Go to Steam Library > Tools and download `Source SDK Base 2013 Multiplayer`
+###### 2. Go to $SteamDir\steamapps\common\Source SDK Base 2013 Multiplayer\bin and open `hammer.exe`. You better pin that file because you will need it everytime.
 
 ## Map Sizes
 
