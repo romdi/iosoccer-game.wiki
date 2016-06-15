@@ -1,6 +1,6 @@
 ## How to setup
 
-####1. 
+######1. 
 
 ## Map Sizes
 
