@@ -1,8 +1,17 @@
+# DO NOT USE SOURCE SDK ANYMORE
+Valve basically stopped using SDK after 2009 engine. We will setup Hammer for the SDK 2013 engine which we do not need Source SDK.
+
 ## How to setup
 
 ##### 1. Go to Steam Library > Tools and download `Source SDK Base 2013 Multiplayer`
-##### 2. Go to $SteamDir\steamapps\common\Source SDK Base 2013 Multiplayer\bin and open `hammer.exe`. You better pin that file because you will need it everytime.
+Singleplayer could work too but I tried it with Multiplayer so we roll with that!
+
+##### 2. Go to $SteamDir\steamapps\common\Source SDK Base 2013 Multiplayer\bin and open `hammer.exe`. 
+You better pin that file because you will need it everytime.
+
 ##### 3. Select `Half-Life 2: Deathmatch'` as game configuration to use.
+Till someone knows how to stop getting that message everytime you open hammer. You have to get used to it.
+
 ##### 4. Select Tools > Options and put your settings like this:
 You can download the ios.fgd at [iosoccer.fgd](https://drive.google.com/file/d/0B7WcU1X8aDdlX3lONzBuRXZQb3M/view?usp=sharing) or copy from the IOSoccer directory `(steamapps/sourcemods/iosoccer)` and move it to `$SteamDir\steamapps\common\Source SDK Base 2013 Multiplayer\bin`.
 
