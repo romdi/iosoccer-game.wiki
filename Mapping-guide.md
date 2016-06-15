@@ -19,7 +19,7 @@ Note: 'Gamedata files' are basically fgd files. You will need to add `ios.fgd`.
 
 ![](https://i.gyazo.com/b64536ea7d445de62b6384f4e0bdd594.png)
 
-##### 5. Copy all the maps, materials and models file from IOSoccer directory to `$SteamDirSteam\steamapps\common\Source SDK Base 2013 Multiplayer\hl2mp`
+##### 5. Copy all the maps, materials and models folders from IOSoccer directory to `$SteamDirSteam\steamapps\common\Source SDK Base 2013 Multiplayer\hl2mp`
 Restart hammer after you done that.
 
 You should be ready to go now!
