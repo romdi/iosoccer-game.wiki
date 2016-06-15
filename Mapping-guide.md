@@ -6,7 +6,7 @@
 ##### 4. Select Tools > Options and put your settings like this:
 You can download the ios.fgd at [iosoccer.fgd](https://drive.google.com/file/d/0B7WcU1X8aDdlX3lONzBuRXZQb3M/view?usp=sharing) or copy from the IOSoccer directory `(steamapps/sourcemods/iosoccer)` and move it to `$SteamDir\steamapps\common\Source SDK Base 2013 Multiplayer\bin`.
 
-Note: 'Gamedata files' are basically fgd. You will need to add `ios.fgd.
+Note: 'Gamedata files' are basically fgd files. You will need to add `ios.fgd.
 
 ![](https://i.gyazo.com/b64536ea7d445de62b6384f4e0bdd594.png)
 
