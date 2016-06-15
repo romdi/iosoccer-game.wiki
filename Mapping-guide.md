@@ -1,5 +1,5 @@
 # DO NOT USE SOURCE SDK ANYMORE
-Valve basically stopped using SDK after 2009 engine. We will setup Hammer for the SDK 2013 engine which we do not need Source SDK.
+Valve stopped using Source SDK after the 2009 engine. We will setup Hammer for the SDK 2013 engine which we do not need Source SDK.
 
 ## How to setup
 
