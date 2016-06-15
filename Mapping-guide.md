@@ -13,7 +13,7 @@ You better pin that file because you will need it everytime.
 Till someone knows how to stop getting that message everytime you open hammer. You have to get used to it.
 
 ##### 4. Select Tools > Options and put your settings like this:
-You can download the ios.fgd at [iosoccer.fgd](https://drive.google.com/file/d/0B7WcU1X8aDdlX3lONzBuRXZQb3M/view?usp=sharing) or copy from the IOSoccer directory ($SteamDir\steamapps\sourcemods\iosoccer)` and move it to `$SteamDir\steamapps\common\Source SDK Base 2013 Multiplayer\bin`.
+You can download the ios.fgd at [iosoccer.fgd](https://drive.google.com/file/d/0B7WcU1X8aDdlX3lONzBuRXZQb3M/view?usp=sharing) or copy from the IOSoccer directory ($SteamDir\steamapps\sourcemods\iosoccer) and move it to `$SteamDir\steamapps\common\Source SDK Base 2013 Multiplayer\bin`.
 
 Note: 'Gamedata files' are basically fgd files. You will need to add `ios.fgd`.
 
