@@ -4,11 +4,10 @@
 First you have to activate rcon access by typing `rcon_password [RCON]` in console.<br> So for example if the RCON password is 'romdi' you fill in `rcon_password romdi`.<br> After activation you **ALWAYS** have to start with `rcon` before making a command.
 
 ## Map change
-Currently there are only 2 maps.
 By doing `changelevel [mapname]` the map will be loaded.
 
 ## Config
-We have 2 sort of configs: match.cfg and indoor.cfg.<br> To activate them simply do `exec [cfg]`.
+We have 3 sort of configs: small.cfg, medium.cfg and large.cfg.<br> To activate them simply do `exec [cfg]`.
 
 ## Kits
 Use `mp_teamkits` to check what list is available in the server.
