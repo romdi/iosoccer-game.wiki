@@ -9,7 +9,7 @@ After connecting to a server, press `TAB` to open the match menu.
 ![](http://i.cubeupload.com/Ictb2E.jpg)
 
 Select any position available and you are ready to play.
-You can take a bot keeper's position by clicking on his name in the team menu.
+You can take the botkeeper's position by clicking on his name in the team menu.
 
 ## Miscellaneous
 
