@@ -1,6 +1,6 @@
 ## How to setup
 
-######1. 
+######1. Go to Steam Library > Tools and download `Source SDK Base 2013 Multiplayer`
 
 ## Map Sizes
 
