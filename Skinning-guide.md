@@ -1,6 +1,6 @@
 ## Textures
 
-Kit Photoshop template (might work with GIMP): https://drive.google.com/file/d/0B7WcU1X8aDdlS0Vscl8wVE5DYWs/view?usp=sharing
+To edit the textures use Photoshop or any other software that can properly handle .psd files (GIMP might have issues with it).
 
 Use [VTFEdit](http://nemesis.thewavelength.net/index.php?c=238#p238) to convert your textures to VTF.
 
@@ -13,6 +13,8 @@ Use [VTFEdit](http://nemesis.thewavelength.net/index.php?c=238#p238) to convert 
 
 ### Kit
 
+**Template:** https://drive.google.com/file/d/0B7WcU1X8aDdlS0Vscl8wVE5DYWs/view?usp=sharing
+
 **Source format:** 24 bit .tga (RGB, 3 channels)
 
 **Import settings:**
@@ -20,6 +22,8 @@ Use [VTFEdit](http://nemesis.thewavelength.net/index.php?c=238#p238) to convert 
 ![](http://i.imgur.com/u8kMkYk.png)
 
 ### Team crest
+
+**Template:** Use Wikipedia to get authentic high quality team crests
 
 **Source format:** 32 bit .tga (RGB + Alpha, 4 channels)
 
@@ -33,6 +37,8 @@ Use [VTFEdit](http://nemesis.thewavelength.net/index.php?c=238#p238) to convert 
 
 ### Shoes
 
+**Template:** https://drive.google.com/file/d/0B7WcU1X8aDdlZkhVdUV4RHUtWGM/view?usp=sharing
+
 **Source format:** 24 bit .tga (RGB, 3 channels)**
 
 **Import settings:**
@@ -40,6 +46,8 @@ Use [VTFEdit](http://nemesis.thewavelength.net/index.php?c=238#p238) to convert 
 ![](http://i.imgur.com/Cljq9Gp.png)
 
 ### Keeper gloves
+
+**Template:** https://drive.google.com/file/d/0B7WcU1X8aDdlbGFRVjVuRUhxeHM/view?usp=sharing
 
 **Source format:** 24 bit .tga (RGB, 3 channels)
 
