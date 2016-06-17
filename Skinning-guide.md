@@ -47,7 +47,7 @@ Use [VTFEdit](http://nemesis.thewavelength.net/index.php?c=238#p238) to convert 
 
 ### Keeper gloves
 
-**Template:** https://drive.google.com/file/d/0B7WcU1X8aDdlbGFRVjVuRUhxeHM/view?usp=sharing
+**Template:** (NOT ADJUSTED TO NEW UV MAP YET) https://drive.google.com/file/d/0B7WcU1X8aDdlbGFRVjVuRUhxeHM/view?usp=sharing
 
 **Source format:** 24 bit .tga (RGB, 3 channels)
 
