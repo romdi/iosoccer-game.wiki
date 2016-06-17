@@ -23,7 +23,7 @@ Use [VTFEdit](http://nemesis.thewavelength.net/index.php?c=238#p238) to convert 
 
 ### Team crest
 
-**Template:** Use Wikipedia to get authentic high quality team crests
+**Template:** Use Wikipedia to get high quality team crests like [this](https://en.wikipedia.org/wiki/FC_Bayern_Munich#/media/File:Logo_FC_Bayern_M%C3%BCnchen.svg)
 
 **Source format:** 32 bit .tga (RGB + Alpha, 4 channels)
 
@@ -39,7 +39,7 @@ Use [VTFEdit](http://nemesis.thewavelength.net/index.php?c=238#p238) to convert 
 
 **Template:** https://drive.google.com/file/d/0B7WcU1X8aDdlZkhVdUV4RHUtWGM/view?usp=sharing
 
-**Source format:** 24 bit .tga (RGB, 3 channels)**
+**Source format:** 24 bit .tga (RGB, 3 channels)
 
 **Import settings:**
 
