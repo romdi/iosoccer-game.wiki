@@ -1,6 +1,6 @@
-# Use of RCON
+# Use of Convars
 
-## Activate
+## Activate (not local)
 First you have to activate rcon access by typing `rcon_password [RCON]` in console.<br> So for example if the RCON password is 'romdi' you fill in `rcon_password romdi`.<br> After activation you **ALWAYS** have to start with `rcon` before making a command.
 
 ## Map change
