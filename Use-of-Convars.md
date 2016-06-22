@@ -29,7 +29,7 @@ After that you put in `sv_playerrotation_minutes [minutes]` so for example in a 
 
 - `sv_autostartmatch 0-1` to autostart the game when all players are on the pitch. This will only work when all the players are moving in a stretch of time. Notice that autostartmatch will work with all players -1 if singlekeeper is activated!
 
-- `sv_singlekeeper 0-2` to activate singlekeeper. 0 will disable singlekeeper, 1 activates but does not block the empty keeper spot. 2 does block the empty keeper spot. Default is 0.
+- `sv_singlekeeper 0-1` to activate singlekeeper. 0 will disable singlekeeper, 1 activates singlekeeper. Default is 0.
 
 - `mp_pitchtexture 0-7` to change pitch texture. 0 and 1 are bright, 2 astro, 3 snow, 4 and 5 dark, 6 mud and 7 sand. Default is 0.
 
