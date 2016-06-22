@@ -8,7 +8,7 @@
 
 [[Troubleshooting]]
 
-[[Use of Admin]]
+[[Use of Convars]]
 
 # Asset creator information
 
