@@ -8,7 +8,7 @@
 
 [[Troubleshooting]]
 
-[[Use of RCON]]
+[[Use of Admin]]
 
 # Asset creator information
 
