@@ -61,7 +61,7 @@ Model viewer is a really useful tool to view your created skins on the IOS model
 
 ![](http://i.imgur.com/QSMEq2v.png)
 
-Setting up model viewer is simple following these easy steps.
+Setting up model viewer is simple following [these easy steps.](https://github.com/iosoccer/iosoccer-game/wiki/Setting-Up-Model-Viewer-for-IOS)
 
 
 ## Kit name and number fonts
