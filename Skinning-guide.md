@@ -59,7 +59,7 @@ Use [VTFEdit](http://nemesis.thewavelength.net/index.php?c=238#p238) to convert 
 
 Model viewer is a really useful tool to view your created skins on the IOS model.
 
-![] http://i.imgur.com/QSMEq2v.png)
+![](http://i.imgur.com/QSMEq2v.png)
 
 Setting up model viewer is simple following these easy steps.
 
