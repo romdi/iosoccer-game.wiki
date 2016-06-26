@@ -55,6 +55,15 @@ Use [VTFEdit](http://nemesis.thewavelength.net/index.php?c=238#p238) to convert 
 
 ![](http://i.imgur.com/Cljq9Gp.png)
 
+## Model Viewer
+
+Model viewer is a really useful tool to view your created skins on the IOS model.
+
+![] http://i.imgur.com/QSMEq2v.png)
+
+Setting up model viewer is simple following these easy steps.
+
+
 ## Kit name and number fonts
 
 You can create a font atlas texture to use a custom typeface on your kit.
