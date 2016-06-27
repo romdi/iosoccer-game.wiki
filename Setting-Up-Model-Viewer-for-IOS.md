@@ -190,7 +190,7 @@ _This part of the tutorial contains a video from h0w on how to compile your kit 
 
 > I made a mistake while talking about Teamcrest.tga, while saving the file as a tga make sure that it is 32bits/pixel not 24. The rest of the kit, players 1-11 and both sets of socks should be saved as 24bits/pixel.
 
-**Updates from the video: **
+**Updates from the video:**
 
 * While in the SDK_content folder instead of creating the directory of ios/materialsrc/models/player/insertteamname make it: iossoccer/materialsrc/models/player/teams/insertteamname
 
