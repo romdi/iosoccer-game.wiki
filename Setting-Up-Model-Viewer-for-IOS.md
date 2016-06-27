@@ -190,12 +190,16 @@ _This part of the tutorial contains a video from h0w on how to compile your kit 
 
 > I made a mistake while talking about Teamcrest.tga, while saving the file as a tga make sure that it is 32bits/pixel not 24. The rest of the kit, players 1-11 and both sets of socks should be saved as 24bits/pixel.
 
-**Update from the video: **
-While in the SDK_content folder instead of creating the directory of ios/materialsrc/models/player/insertteamname make it: iossoccer/materialsrc/models/player/teams/insertteamname
+**Updates from the video: **
+
+* While in the SDK_content folder instead of creating the directory of ios/materialsrc/models/player/insertteamname make it: iossoccer/materialsrc/models/player/teams/insertteamname
+
+* The name of the VTF you create should _not_ be outfield.vtf - instead, it should be called _kit.vtf_
 
 **To look at your kit:**
  
 * Copy the VTF's you just created from your teams folder in iosoccer directory and paste them into sourcemods\iosoccer\materials\models\player\default
+* Edit kit.vm**t** so that $detailblendfactor is 0. Please edit this back when done or names and numbers in game will disappear
 * Launch SourceSDK
 * Set "Engine Version" to "Source Engine 2007"
 * Set "Current Game" to "iosoccer"
