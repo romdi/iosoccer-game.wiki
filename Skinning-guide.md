@@ -29,7 +29,7 @@ Use [VTFEdit](http://nemesis.thewavelength.net/index.php?c=238#p238) to convert 
 
 **Import settings:**
 
-![](http://i.imgur.com/lXMlKHI.png)
+![](http://i.imgur.com/wocKkrs.png)
 
 **VTF flags:**
 
@@ -43,7 +43,7 @@ Use [VTFEdit](http://nemesis.thewavelength.net/index.php?c=238#p238) to convert 
 
 **Import settings:**
 
-![](http://i.imgur.com/Cljq9Gp.png)
+![](http://i.imgur.com/Jc3jynE.png)
 
 ### Keeper gloves
 
@@ -53,7 +53,7 @@ Use [VTFEdit](http://nemesis.thewavelength.net/index.php?c=238#p238) to convert 
 
 **Import settings:**
 
-![](http://i.imgur.com/Cljq9Gp.png)
+![](http://i.imgur.com/Jc3jynE.png)
 
 ## Model Viewer
 
