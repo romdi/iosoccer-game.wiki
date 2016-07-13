@@ -49,7 +49,7 @@ Template: **[small_template.vmf](https://drive.google.com/file/d/0B7WcU1X8aDdlbV
 ### Medium
 Prefix: **medium_**
 
-Players per side: **6v6, 7v7**
+Players per side: **7v7**
 
 Dimensions: **4500 units long, 2900 units wide**
 
