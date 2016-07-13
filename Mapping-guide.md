@@ -29,7 +29,7 @@ You should be ready to go now!
 There are 3 official field sizes in IOSoccer. If you want your stadium to be used in official competitions, the field needs to have the exact dimensions listed below. The dimensions are standardized to make it easier for players to get a feeling for the field, so please try to adhere to them whenever possible.
 
 ### Default
-Prefix NONE
+Prefix: **NONE** (will be clear soon)
 
 Player per side: **8v8**
 
