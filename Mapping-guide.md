@@ -35,7 +35,7 @@ Player per side: **8v8**
 
 Dimensions: **4800 units long, 3100 units wide**
 
-Template: [ios_template.vmf](https://drive.google.com/file/d/0B5gkxVYa-FHORlRaYm8tRVlqQWM/view?usp=sharing)
+Template: [ios_template.vmf](https://drive.google.com/file/d/0B5gkxVYa-FHOVVQzdmx5bzVlMXM/view?usp=sharing)
 
 ### Small
 Prefix: **small_**
