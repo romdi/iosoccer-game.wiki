@@ -40,11 +40,10 @@ Template: [ios_template.vmf](https://drive.google.com/file/d/0B5gkxVYa-FHONUVjen
 ### Small
 Prefix: **small_**
 
-Players per side: **4v4, 5v5**
+Players per side: **4v4**
 
 Dimensions: **3200 units long, 2050 units wide**
 
-Template: **[small_template.vmf](https://drive.google.com/file/d/0B7WcU1X8aDdlbVpRSUZVUnNmLUU/view?usp=sharing)**
 
 ### Medium
 Prefix: **medium_**
@@ -53,7 +52,6 @@ Players per side: **7v7**
 
 Dimensions: **4500 units long, 2900 units wide**
 
-Template: **[medium_template.vmf](https://drive.google.com/file/d/0B7WcU1X8aDdlVkpDRlBnNnJIWGM/view?usp=sharing)**
 
 ### Large
 Prefix: **large_**
@@ -62,7 +60,6 @@ Players per side: **9v9**
 
 Dimensions: **5200 units long, 3350 units wide**
 
-Template: **[large_template.vmf](https://drive.google.com/file/d/0B7WcU1X8aDdlQklFT0RaOXpaZXM/view?usp=sharing)**
 
 ### Training
 Prefix: **training_**
