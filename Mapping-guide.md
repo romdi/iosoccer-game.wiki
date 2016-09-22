@@ -44,7 +44,7 @@ Prefix: **8v8_**
 
 Dimensions: **4800 units long, 3100 units wide**
 
-Template: [ios_template.vmf](https://drive.google.com/file/d/0B5gkxVYa-FHONUVjenJ0dlVBSGM/view?usp=sharing)
+Template: [8v8_template.vmf](https://drive.google.com/file/d/0B5gkxVYa-FHONUVjenJ0dlVBSGM/view?usp=sharing)
 
 ### 9v9
 Prefix: **9v9_**
