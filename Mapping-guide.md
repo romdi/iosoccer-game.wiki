@@ -59,8 +59,8 @@ Use this prefix for custom training maps that can be used to practice the game.
 
 Maps can also include mini-games like tennis or anything else that involves the ball.
 
-### Other
-Prefix: **other_**
+### Fun
+Prefix: **fun_**
 
 Use this prefix for custom maps that don't fit in any of the above categories.
 
