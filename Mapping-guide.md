@@ -28,35 +28,26 @@ You should be ready to go now!
 
 There are 3 official field sizes in IOSoccer. If you want your stadium to be used in official competitions, the field needs to have the exact dimensions listed below. The dimensions are standardized to make it easier for players to get a feeling for the field, so please try to adhere to them whenever possible.
 
-### Default
-Prefix: **NONE** (will be clear soon)
+### 4v4
+Prefix: **4v4_**
 
-Player per side: **8v8**
+Dimensions: **3200 units long, 2050 units wide**
+
+
+### 7v7
+Prefix: **7v7_**
+
+Dimensions: **4500 units long, 2900 units wide**
+
+### 8v8
+Prefix: **8v8_**
 
 Dimensions: **4800 units long, 3100 units wide**
 
 Template: [ios_template.vmf](https://drive.google.com/file/d/0B5gkxVYa-FHONUVjenJ0dlVBSGM/view?usp=sharing)
 
-### Small
-Prefix: **small_**
-
-Players per side: **4v4**
-
-Dimensions: **3200 units long, 2050 units wide**
-
-
-### Medium
-Prefix: **medium_**
-
-Players per side: **7v7**
-
-Dimensions: **4500 units long, 2900 units wide**
-
-
 ### Large
-Prefix: **large_**
-
-Players per side: **9v9**
+Prefix: **9v9_**
 
 Dimensions: **5200 units long, 3350 units wide**
 
