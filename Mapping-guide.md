@@ -46,7 +46,7 @@ Dimensions: **4800 units long, 3100 units wide**
 
 Template: [ios_template.vmf](https://drive.google.com/file/d/0B5gkxVYa-FHONUVjenJ0dlVBSGM/view?usp=sharing)
 
-### Large
+### 9v9
 Prefix: **9v9_**
 
 Dimensions: **5200 units long, 3350 units wide**
