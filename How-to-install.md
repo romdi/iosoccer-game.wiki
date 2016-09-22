@@ -5,7 +5,7 @@ Select `Tools` and look for `Source SDK Base 2007` in the list. Right-click and 
 2. Run `Source SDK Base 2007` once.  
 Let it load until you see the main menu, then click `Quit`. Some people need to do this to be able to run IOSoccer, so just run it to be on the safe side.
 
-3.  Download https://drive.google.com/file/d/0B5gkxVYa-FHOR1YyVkVxLTltRDA/view?usp=sharing and extract the game files manually in X:Program Files (x86)/Steam/steamapps/sourcemods directory.
+3.  Download https://drive.google.com/file/d/0B5gkxVYa-FHOdmlvQVpQVmtOSzg/view?usp=sharing and extract the game files manually in X:Program Files (x86)/Steam/steamapps/sourcemods directory.
 
 4. Restart Steam. The mod should now show up in your game list.
 
