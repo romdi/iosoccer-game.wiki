@@ -24,6 +24,8 @@ Restart hammer after you done that.
 
 You should be ready to go now!
 
+Template: [8v8_template.vmf](https://drive.google.com/file/d/0B5gkxVYa-FHONUVjenJ0dlVBSGM/view?usp=sharing)
+
 ## Map Sizes
 
 We recommend that the length / width scale should be around 1.55.
@@ -49,8 +51,6 @@ Dimensions: **4500 units long, 2900 units wide**
 Prefix: **8v8_**
 
 Dimensions: **4800 units long, 3100 units wide**
-
-Template: [8v8_template.vmf](https://drive.google.com/file/d/0B5gkxVYa-FHONUVjenJ0dlVBSGM/view?usp=sharing)
 
 ### 9v9
 Prefix: **9v9_**
