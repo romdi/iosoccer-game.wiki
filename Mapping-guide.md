@@ -26,8 +26,6 @@ You should be ready to go now!
 
 ## Map Sizes
 
-There are 3 official field sizes in IOSoccer. If you want your stadium to be used in official competitions, the field needs to have the exact dimensions listed below. The dimensions are standardized to make it easier for players to get a feeling for the field, so please try to adhere to them whenever possible.
-
 ### 4v4
 Prefix: **4v4_**
 
