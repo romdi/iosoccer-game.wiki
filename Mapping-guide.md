@@ -26,6 +26,9 @@ You should be ready to go now!
 
 ## Map Sizes
 
+We recommend that the length / width scale should be around 1.55.
+Lets say if you want to make a map with 2800 length. The ideal width would be 1800. (2800 / 1800 = 1.56)
+
 ### 4v4
 Prefix: **4v4_**
 
