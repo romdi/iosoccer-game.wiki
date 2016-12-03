@@ -4,14 +4,14 @@ To edit the textures use Photoshop or any other software that can properly handl
 
 Use [VTFEdit](http://nemesis.thewavelength.net/index.php?c=238#p238) to convert your textures to VTF.
 
-### All
+## All
 
 **Import settings:**
 
 ![](http://i.imgur.com/xYEgP14.png)
 ![](http://i.imgur.com/zRdgOGj.png)
 
-### Kit
+## Kit
 
 **Template:** https://drive.google.com/file/d/0B7WcU1X8aDdlS0Vscl8wVE5DYWs/view?usp=sharing
 
@@ -21,7 +21,7 @@ Use [VTFEdit](http://nemesis.thewavelength.net/index.php?c=238#p238) to convert 
 
 ![](http://i.imgur.com/u8kMkYk.png)
 
-### Team crest
+## Team crest
 
 **Template:** Visit a team's Wikipedia page to get a high quality team crest like [this](https://en.wikipedia.org/wiki/FC_Bayern_Munich#/media/File:Logo_FC_Bayern_M%C3%BCnchen.svg)
 
@@ -35,7 +35,7 @@ Use [VTFEdit](http://nemesis.thewavelength.net/index.php?c=238#p238) to convert 
 
 ![](http://i.imgur.com/nnvstyq.png)
 
-### Shoes
+## Shoes
 
 **Template:** https://drive.google.com/file/d/0B7WcU1X8aDdlZkhVdUV4RHUtWGM/view?usp=sharing
 
@@ -45,7 +45,7 @@ Use [VTFEdit](http://nemesis.thewavelength.net/index.php?c=238#p238) to convert 
 
 ![](http://i.imgur.com/Jc3jynE.png)
 
-### Keeper gloves
+## Keeper gloves
 
 **Template:** https://drive.google.com/file/d/0B7WcU1X8aDdlRzBpZ1huejZ0ZEU/view?usp=sharing
 
