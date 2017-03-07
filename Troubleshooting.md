@@ -2,7 +2,7 @@
 
 Make sure the game was installed or manually extracted into the correct folder. Your `maps` folder should be at a location similar to `C:\Program Files (x86)\Steam\steamapps\sourcemods\iosoccer\maps`.
 
-### I can't see some servers in the server browser
+### The server browser doesn't show all servers
 
 Make sure the checkbox for "Show Map List" at the bottom of the server browser is unchecked.
 
