@@ -2,6 +2,10 @@
 
 Make sure the game was installed or manually extracted into the correct folder. Your `maps` folder should be at a location similar to `C:\Program Files (x86)\Steam\steamapps\sourcemods\iosoccer\maps`.
 
+### I can't see some servers in the server browser
+
+Make sure the checkbox for "Show Map List" at the bottom of the server browser is unchecked.
+
 ### Launch parameters don't work
 
 Valve broke launch parameter support for Source SDK Base 2007 mods a while ago.  
@@ -24,7 +28,7 @@ Post a download link to the file in the [IOSoccer chat](http://chat.iosoccer.com
 
 ### I have no console in game
 
-Right-click `IOSoccer` in the game list, select `Properties`, `SET LAUNCH OPTIONS...` and add `-console` to the parameter list.
+~~Right-click `IOSoccer` in the game list, select `Properties`, `SET LAUNCH OPTIONS...` and add `-console` to the parameter list.~~ See above for launch parameters. Put -console at the end of the line.
 
 ### Some of my controls don't work (e.g. sprint)
 
