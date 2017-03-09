@@ -34,18 +34,27 @@ Lets say if you want to make a map with 2800 length. The ideal width would be 18
 ### 3v3
 Prefix: **3v3_**
 
-Dimensions: **2800 units longs, 1800 units wide**
+Dimensions: **2800 units longs, 2100 units wide**
 
 ### 4v4
 Prefix: **4v4_**
 
-Dimensions: **3200 units long, 2050 units wide**
+Dimensions: **3200 units long, 2300 units wide**
 
+### 5v5
+Prefix: **4v4_**
+
+Dimensions: **3600 units long, 2500 units wide**
+
+### 6v6
+Prefix: **4v4_**
+
+Dimensions: **4000 units long, 2700 units wide**
 
 ### 7v7
 Prefix: **7v7_**
 
-Dimensions: **4500 units long, 2900 units wide**
+Dimensions: **4400 units long, 2900 units wide**
 
 ### 8v8
 Prefix: **8v8_**
@@ -55,8 +64,17 @@ Dimensions: **4800 units long, 3100 units wide**
 ### 9v9
 Prefix: **9v9_**
 
-Dimensions: **5200 units long, 3350 units wide**
+Dimensions: **5200 units long, 3300 units wide**
 
+### 10v10
+Prefix: **10v10_**
+
+Dimensions: **5600 units long, 3500 units wide**
+
+### 11v11
+Prefix: **11v11_**
+
+Dimensions: **6000 units long, 3700 units wide**
 
 ### Training
 Prefix: **training_**
