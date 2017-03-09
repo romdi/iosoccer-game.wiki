@@ -28,9 +28,6 @@ Template: [8v8_template.vmf](https://drive.google.com/file/d/0B5gkxVYa-FHONUVjen
 
 ## Map Sizes
 
-We recommend that the length / width scale should be around 1.55.
-Lets say if you want to make a map with 2800 length. The ideal width would be 1800. (2800 / 1800 = 1.56)
-
 ### 3v3
 Prefix: **3v3_**
 
