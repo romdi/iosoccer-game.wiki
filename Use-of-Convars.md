@@ -7,7 +7,7 @@ First you have to activate rcon access by typing `rcon_password [RCON]` in conso
 By doing `changelevel [mapname]` the map will be loaded.
 
 ## Config (not local)
-We have 3 sort of configs: match.cfg, indoor.cfg and training.cfg.<br> To activate them simply do `exec [cfg]`.
+We have 3 sort of configs: 4v4.cfg, 8v8.cfg and training.cfg.<br> To activate them simply do `exec [cfg]`.
 
 ## Kits
 Use `mp_teamkits` to check what list is available in the server.
