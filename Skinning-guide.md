@@ -1,7 +1,7 @@
 # Team kit
 
 ## Files
-* `iosoccer\materials\models\player\custom\teamkits\{team}_{kit}_{author}`: Path to the team kit
+* `iosoccer\materials\models\player\custom\teamkits\{team}_{kit}_{author}`: Path to team kit
 * `keeper.vtf`: Keeper texture
 * `kitdata.txt`: Metadata
 * `outfield.vtf`: Outfield texture
