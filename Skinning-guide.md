@@ -19,98 +19,98 @@ Folder: `iosoccer\materials\models\player\custom\teamkits\superstars_away1718_ni
 ```
 KitData
 {
-	Name		"Away 17/18"
-	Author		"Nicelad"
-	Tags		"Summer League 17, competition"			// [Optional] Separate tags by commas
+    Name			"Away 17/18"
+    Author			"Nicelad"
+    Tags			"Summer League 17, competition"		// [Optional] Separate tags by commas
 
-	PrimaryColor 	"88 191 217 255"				// Red Green Blue Alpha
-	SecondaryColor 	"255 255 255 255"
+    PrimaryColor 		"88 191 217 255"			// Red Green Blue Alpha
+    SecondaryColor 		"255 255 255 255"
 
-	Team
-	{
-		Code 			"STARS"
-		ShortName 		"Stars"
-		LongName 		"Superstars"
-		IsClub 			1				// 0: National team | 1: Club
-		IsReal 			0				// 0: Team really exists | 1: Made up team
-		FifaCountryCode 	"ENG"				// [Optional] Home country of the club
-	}
+    Team
+    {
+        Code 			"STARS"
+        ShortName 		"Stars"
+        LongName 		"Superstars"
+        IsClub 			1					// 0: National team | 1: Club
+        IsReal 			0					// 0: Team really exists | 1: Made up team
+        FifaCountryCode 	"ENG"					// [Optional] Home country of the club
+    }
 
-	Outfield
-	{
-		HasCollar			1			// [Optional] 0: Collar mesh off | 1: Collar mesh on
+    Outfield
+    {
+        HasCollar		1					// [Optional] 0: Collar mesh off | 1: Collar mesh on
 
-		ShirtName
-		{
-			FillColor 		"0 0 0 255"			
-			OutlineColor		"255 255 255 255"
-			HorizontalOffset 	0			// -: Move name left | +: Move name right
-			VerticalOffset 		0			// -: Move name down | +: Move name up
-		}
+        ShirtName
+        {
+            FillColor 		"0 0 0 255"			
+            OutlineColor	"255 255 255 255"
+            HorizontalOffset 	0					// -: Move name left | +: Move name right
+            VerticalOffset 	0					// -: Move name down | +: Move name up
+        }
 
-		ShirtBackNumber
-		{
-			FillColor 		"0 0 0 255"
-			OutlineColor		"255 255 255 255"
-			HorizontalOffset 	0
-			VerticalOffset 		0
-		}
+        ShirtBackNumber
+        {
+            FillColor 		"0 0 0 255"
+            OutlineColor	"255 255 255 255"
+            HorizontalOffset 	0
+            VerticalOffset 	0
+        }
 
-		ShortsNumber
-		{
-			IsOnRightLeg		0
-			FillColor 		"255 255 255 255"
-			OutlineColor		"255 255 255 255"
-			HorizontalOffset 	0
-			VerticalOffset 		0
-		}
+        ShortsNumber
+        {
+            IsOnRightLeg	0
+            FillColor 		"255 255 255 255"
+            OutlineColor	"255 255 255 255"
+            HorizontalOffset 	0
+            VerticalOffset 	0
+        }
 
-		ShirtFrontNumber					// [Optional] Usually only for national teams
-		{
-			FillColor 		"0 0 0 255"
-			OutlineColor		"255 255 255 255"
-			HorizontalOffset 	0
-			VerticalOffset 		0
-		}
-	}
-	
-	Keeper
-	{
-		HasCollar	1
-		
-		ShirtName
-		{
-			FillColor 		"0 0 0 255"
-			OutlineColor		"0 0 0 255"
-			HorizontalOffset 	0
-			VerticalOffset 		0
-		}
+        ShirtFrontNumber						// [Optional] Usually only for national teams
+        {
+            FillColor 		"0 0 0 255"
+            OutlineColor	"255 255 255 255"
+            HorizontalOffset 	0
+            VerticalOffset 	0
+        }
+    }
+    
+    Keeper
+    {
+        HasCollar	        1
+        
+        ShirtName
+        {
+            FillColor 		"0 0 0 255"
+            OutlineColor	"0 0 0 255"
+            HorizontalOffset 	0
+            VerticalOffset 	0
+        }
 
-		ShirtBackNumber
-		{
-			FillColor 		"0 0 0 255"
-			OutlineColor		"0 0 0 255"
-			HorizontalOffset 	0
-			VerticalOffset 		0
-		}
+        ShirtBackNumber
+        {
+            FillColor 		"0 0 0 255"
+            OutlineColor	"0 0 0 255"
+            HorizontalOffset 	0
+            VerticalOffset 	0
+        }
 
-		ShortsNumber
-		{
-			IsOnRightLeg		0
-			FillColor 		"0 0 0 255"
-			OutlineColor		"0 0 0 255"
-			HorizontalOffset 	0
-			VerticalOffset 		0
-		}
+        ShortsNumber
+        {
+            IsOnRightLeg	0
+            FillColor 		"0 0 0 255"
+            OutlineColor	"0 0 0 255"
+            HorizontalOffset 	0
+            VerticalOffset 	0
+        }
 
-		ShirtFrontNumber
-		{
-			FillColor 		"0 0 0 255"
-			OutlineColor		"255 255 255 255"
-			HorizontalOffset 	0
-			VerticalOffset 		0
-		}
-	}
+        ShirtFrontNumber
+        {
+            FillColor 		"0 0 0 255"
+            OutlineColor	"255 255 255 255"
+            HorizontalOffset 	0
+            VerticalOffset 	0
+        }
+    }
 }
 ```
 
