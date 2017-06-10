@@ -21,9 +21,9 @@ KitData
 {
     Name			"Away 17/18"
     Author			"Nicelad"
-    Tags			"ISC 17, cup"		// [Optional] Separate tags by commas
+    Tags			"ISC 17, cup"	  // [Optional] Separate tags by commas
 
-    PrimaryColor 		"88 191 217 255"	// Red Green Blue Alpha
+    PrimaryColor 		"88 191 217 255"  // Red Green Blue Alpha
     SecondaryColor 		"255 255 255 255"
 
     Team
@@ -38,7 +38,7 @@ KitData
 
     Outfield
     {
-        HasCollar		1		// [Optional] 0: Collar mesh off | 1: Collar mesh on
+        HasCollar		1	// [Optional] 0: Collar mesh off | 1: Collar mesh on
 
         ShirtName
         {
