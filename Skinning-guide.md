@@ -32,7 +32,7 @@ KitData
         ShortName 		"Stars"
         LongName 		"Superstars"
         IsClub 			1		// 0: National team | 1: Club
-        IsReal 			0		// 0: Team really exists | 1: Made up team
+        IsReal 			0		// 0: Real team | 1: Made up team
         FifaCountryCode 	"ENG"		// [Optional] Home country of the club
     }
 
