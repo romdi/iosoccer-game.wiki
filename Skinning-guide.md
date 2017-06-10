@@ -38,7 +38,7 @@ KitData
 
     Outfield
     {
-        HasCollar		1	// [Optional] 0: Collar mesh off | 1: Collar mesh on
+        HasCollar		1  // [Optional] 0: Collar mesh off | 1: Collar mesh on
 
         ShirtName
         {
