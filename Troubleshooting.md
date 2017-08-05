@@ -1,3 +1,7 @@
+### The game cuts off my player name when I restart it
+
+Source 2007 doesn't support non-ASCII characters in .cfgs.
+
 ### The server browser doesn't show all servers
 
 Make sure the checkbox for "Show Map List" at the bottom of the server browser is unchecked.
