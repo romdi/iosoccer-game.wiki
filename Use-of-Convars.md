@@ -14,7 +14,7 @@ Use `mp_teamkits` to check what list is available in the server.
 After that you do `mp_teamkits [number] [number]` by selecting 2 kits.<br> The first number is obviously the home team in-game. **(SO NOT THE KITS)**
 
 ## Bench and kick
-First type `users` to check the userid of a particular player. It's the 2nd number that you see. So if you see something like '3:69' the ID is 69. 
+First type `rcon users` to check the userid of a particular player. It's the 2nd number that you see. So if you see something like '3:69' the ID is 69. 
 
 Follow that by doing either `benchid [userid]` or `kickid [userid]`.
 For bench there is also a collective way to bench players. By doing `benchall 0` to bench everyone who is on the pitch. `benchall 1` benches all home team. `benchall 2` benches all away team.
