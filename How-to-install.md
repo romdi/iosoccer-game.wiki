@@ -1,1 +1,0 @@
-Request a Steam re-release key [here](https://forums.iosoccer.com/t/steam-pre-release-access/220/135)!
